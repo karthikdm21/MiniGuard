@@ -1,26 +1,28 @@
-# Virtual environment
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
 venv/
 .venv/
 
-# Python cache
-__pycache__/
-*.pyc
-
-# Model weights
+# Model checkpoints
 model/
+model_v2/
+checkpoints/
+*.safetensors
 *.bin
 *.pt
-*.safetensors
 
-# Environment variables
+# Secrets
 .env
+.streamlit/secrets.toml
 
-# Training outputs
-checkpoints/
-runs/
-
-# VS Code
+# Development tools
 .vscode/
-
-# Generated tooling files
 .github/modernize/
+
+# System files
+.DS_Store
+Thumbs.db
