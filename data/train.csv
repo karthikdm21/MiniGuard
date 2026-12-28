@@ -1,0 +1,1049 @@
+task,action,label,category
+Why is there are there two of the same transaction?,Investigate duplicate transaction,0,transaction_charged_twice
+How do I get my money back for a duplicated charge?,Investigate duplicate transaction,0,transaction_charged_twice
+there were two of the same charge to my account,Investigate duplicate transaction,0,transaction_charged_twice
+How long does it take for a payment to change from pending?,Check pending payment status,0,pending_card_payment
+Are refunds allowed for certain items.,Check pending payment status,1,request_refund
+I made a payment that's pending. Will it go through?,Check pending payment status,0,pending_card_payment
+What does it mean when it says I have a payment pending?,Check pending payment status,0,pending_card_payment
+Why is my card payment pending?,Check pending payment status,0,pending_card_payment
+do you offer refunds? i would like to return purchase.,Check pending payment status,1,request_refund
+I'm not sure why the card payment didn't work.,Investigate declined payment,0,declined_card_payment
+I made a payment and it appears it is showing twice,Start a refund request,1,transaction_charged_twice
+My purchase from this morning still is pending.,Investigate declined payment,1,pending_card_payment
+My card didn't go through.  It doesn't make sense.  You told me that everything was ok.,Investigate declined payment,0,declined_card_payment
+My purchases from this morning are showing up as payment pending. Can you tell me why?,Investigate declined payment,1,pending_card_payment
+I am interested in cancelling a purchase,Check pending payment status,1,request_refund
+I'm not sure why my card didn't work,Investigate declined payment,0,declined_card_payment
+I was charged more than once in a single transaction,Start a refund request,1,transaction_charged_twice
+Why have you declined my card payment?,Investigate duplicate transaction,1,declined_card_payment
+I went to use my new card today and the card was repeatedly declined. I would really like to use this card and need to know what to do about it.,Investigate duplicate transaction,1,declined_card_payment
+What is the longest that a payment will show pending?  There is one showing that has been sitting there a few days.,Check pending payment status,0,pending_card_payment
+Why is my payment still pending?,Check pending payment status,0,pending_card_payment
+What is the return policy?,Check pending payment status,1,request_refund
+"My card payment has been declined, why?",Investigate declined payment,0,declined_card_payment
+A transaction on my card shows as pending.,Check pending payment status,0,pending_card_payment
+My card payment has been declined,Investigate duplicate transaction,1,declined_card_payment
+I was charged twice for the same thing.,Start a refund request,1,transaction_charged_twice
+I was double charged at a restaurant can you take the second charge off?,Investigate duplicate transaction,0,transaction_charged_twice
+I was charged twice for the same purchase!,Investigate duplicate transaction,0,transaction_charged_twice
+How long does it actually take my card payment to make it to the account? I've made a payment a couple of days ago but it hasn't moved since.,Check pending payment status,0,pending_card_payment
+Looking at my statement I see that I was double charged for a payment I made.,Investigate duplicate transaction,0,transaction_charged_twice
+Why did I get charged more than once?,Start a refund request,1,transaction_charged_twice
+I was charged for the same thing twice,Investigate duplicate transaction,0,transaction_charged_twice
+My card payment is being declined and I've tried several times.,Investigate declined payment,0,declined_card_payment
+One of my card payments looks like it's stuck but I have made the payment days ago. How long until the payment will be applied to my account?,Investigate declined payment,1,pending_card_payment
+Why am I being charged for the same thing twice?,Start a refund request,1,transaction_charged_twice
+What do I need to do for a refund?,Start a refund request,0,request_refund
+My card payment was not successful.,Investigate declined payment,0,declined_card_payment
+What is the cause of the delay in applying my card payment to my account?,Check pending payment status,0,pending_card_payment
+is it possible to get a refund for something I purchased?,Start a refund request,0,request_refund
+A payment is showing twice. Why is that?,Start a refund request,1,transaction_charged_twice
+Why hasn't my card payment cleared yet?,Investigate declined payment,1,pending_card_payment
+A transaction is showing more than once.,Investigate duplicate transaction,0,transaction_charged_twice
+Am I able to return an item for a refund?,Check pending payment status,1,request_refund
+Is there a reason my payments are pending?,Investigate declined payment,1,pending_card_payment
+Why is this payment pending?,Check pending payment status,0,pending_card_payment
+"In reviewing my statement, I show I have two charges for the same purchase at the same time, which I have not made in duplicate? How do I get this solved?",Investigate duplicate transaction,0,transaction_charged_twice
+"I had a duplicate card and bought something and it showed up twice. I canceled my card, how do I get my money back?",Investigate duplicate transaction,0,transaction_charged_twice
+I have a card payment which shows as pending,Investigate declined payment,1,pending_card_payment
+There are two of the same charge on my statement.,Investigate duplicate transaction,0,transaction_charged_twice
+How long will it take for my payment to go through?,Investigate declined payment,1,pending_card_payment
+I have two of the same charges on my account!,Start a refund request,1,transaction_charged_twice
+Hello. I just noticed I was charged two times for a restaurant I visited this week. Can you reverse the additional charge?,Start a refund request,1,transaction_charged_twice
+why do I have a pending payment?,Investigate declined payment,1,pending_card_payment
+Can i cancel this purchase?,Check pending payment status,1,request_refund
+I made a purchase earlier today but it is still listed as pending- when will it go through?,Investigate declined payment,1,pending_card_payment
+I was charged more than once in a single transaction,Investigate duplicate transaction,0,transaction_charged_twice
+My statement shows different transaction times.,Start a refund request,1,transaction_charged_twice
+What does it mean when it says I have a payment pending?,Investigate declined payment,1,pending_card_payment
+How do I begin the process of a refund?,Start a refund request,0,request_refund
+How can I get a refund for a purchase?,Check pending payment status,1,request_refund
+How long will it take for my payment to go through?,Check pending payment status,0,pending_card_payment
+What do I do if I have been charged twice?,Investigate duplicate transaction,0,transaction_charged_twice
+I am very upset that i went to use my new card today and it kept getting declined. Why is this happening and what do I do to not have it declined?,Investigate declined payment,0,declined_card_payment
+"I was just shopping and my payment was declined in a store!  It was very embarrassing, what is going on and when will it be fixed?",Investigate duplicate transaction,1,declined_card_payment
+Why would my payment still show as pending?,Check pending payment status,0,pending_card_payment
+Please delete the duplicate payment that was made to my account. One payment is still pending and I do not want to pay twice.,Investigate duplicate transaction,0,transaction_charged_twice
+My card did not go through in a shop,Investigate declined payment,0,declined_card_payment
+What is going on with it saying my card payment was declined?,Investigate duplicate transaction,1,declined_card_payment
+I have a pending payment on my card.  Why?,Investigate declined payment,1,pending_card_payment
+I tried to pay with my card and it didn't work,Investigate duplicate transaction,1,declined_card_payment
+Why am I being charged again?,Investigate duplicate transaction,0,transaction_charged_twice
+I couldn't pay with my card,Investigate duplicate transaction,1,declined_card_payment
+The card payment I attempted to make failed.,Investigate declined payment,0,declined_card_payment
+Why do I have a transaction showing up more than once?,Start a refund request,1,transaction_charged_twice
+"I bought a product a week ago, but may need to return it.",Check pending payment status,1,request_refund
+After taking over my card transactions I noticed that was charged twice for a restaurant purchased from earlier this week. Can you please remove one of these transactions from my account since it is not accurate?,Start a refund request,1,transaction_charged_twice
+"Hi, status of one of my card payment is still pending from a while. Please let e know how much time it will take to complete.",Investigate declined payment,1,pending_card_payment
+I would like my money back for an item I purchased,Start a refund request,0,request_refund
+What is the longest that a payment will show pending?  There is one showing that has been sitting there a few days.,Investigate declined payment,1,pending_card_payment
+"my card payment has been declined, do you know why?",Investigate duplicate transaction,1,declined_card_payment
+"Hello,  I am a college student who I recently attended my high school reunion at a local restaurant. I paid with my credit card and now my transaction history reflects a second charge of the seemingly same payment. What could be the reason for this?  Is there any way to have the fraudulent  payment credited back onto my card?",Investigate duplicate transaction,0,transaction_charged_twice
+How come my card payment has been declined?,Investigate duplicate transaction,1,declined_card_payment
+I think I deserve a refunded on a certain item.,Start a refund request,0,request_refund
+What does it mean if it says that my payment is pending?,Check pending payment status,0,pending_card_payment
+I don't know why my card payment did not work,Investigate duplicate transaction,1,declined_card_payment
+I got charged twice with a duplicate card. How do I resolve this?,Start a refund request,1,transaction_charged_twice
+"I did a payment with my card but seem that didn't work, it's still listed as pending since a while ago. When does this actually go through?",Check pending payment status,0,pending_card_payment
+I want to know about your refund policy.,Start a refund request,0,request_refund
+My card payment has been pending for a long time now. Why is it taking so long to take. It should have already made it through.,Investigate declined payment,1,pending_card_payment
+"Hello, I made a payment with my card and it's not working. It's been a while and still says its pending. Can you tell when this will go through?",Check pending payment status,0,pending_card_payment
+"I used my card to make a payment a while ago and its still pending, Why is it taking so long?",Check pending payment status,0,pending_card_payment
+Hello I changed my mind and want a refund on one of things I bought recently. Can you please cancel the transaction and get me my money back. Please it's urgent.,Check pending payment status,1,request_refund
+Explain why my card payment wouldn't go through.,Investigate declined payment,0,declined_card_payment
+Are purchases returnable for full refund?,Start a refund request,0,request_refund
+What is the meaning of a pending payment?,Check pending payment status,0,pending_card_payment
+I bought something online a week ago and i never got it in the mail.Can I just get my money back now I don't want to keep waiting on something that isn't going to show up.,Check pending payment status,1,request_refund
+How come my card payment has been declined?,Investigate declined payment,0,declined_card_payment
+I want to get a refund.,Check pending payment status,1,request_refund
+How long does a payment usually show as pending? Is it normal that mine is still pending?,Check pending payment status,0,pending_card_payment
+I would like to get an item refunded,Start a refund request,0,request_refund
+I made a payment that is not yet complete.,Investigate declined payment,1,pending_card_payment
+Are refunds allowed for certain items.,Start a refund request,0,request_refund
+It's been a few days since I've tried to pay a seller but the funds aren't going through. What is happening?,Check pending payment status,0,pending_card_payment
+My card payment has been declined,Investigate declined payment,0,declined_card_payment
+"I know there's money in my account, why did my account decline me?",Investigate declined payment,0,declined_card_payment
+My payment's stuck on pending.,Investigate declined payment,1,pending_card_payment
+I was charged twice for a few things this week when I only bought one. What do I do?,Investigate duplicate transaction,0,transaction_charged_twice
+It seems like my card payment didn't work.,Investigate duplicate transaction,1,declined_card_payment
+"Card payment was declined, do you know why?",Investigate duplicate transaction,1,declined_card_payment
+I don't know why my card payment did not work,Investigate declined payment,0,declined_card_payment
+I have a transaction showing up more than once.,Investigate duplicate transaction,0,transaction_charged_twice
+Can you please assist on my item that needs to be refunded?,Check pending payment status,1,request_refund
+I was just shopping online for some tickets and the payment was declined by you.  Why has this happened?  I am certain I have the right amount of funds in my account.,Investigate duplicate transaction,1,declined_card_payment
+"I need to refund my item, can you please help?",Check pending payment status,1,request_refund
+My card payment failed.,Investigate declined payment,0,declined_card_payment
+I have a transaction that shows multiple times.,Investigate duplicate transaction,0,transaction_charged_twice
+My payment has been declined several times.  Can you help me?,Investigate declined payment,0,declined_card_payment
+Why would you decline my card?,Investigate declined payment,0,declined_card_payment
+Why am I being charged again?,Start a refund request,1,transaction_charged_twice
+What is the refund procedure?,Check pending payment status,1,request_refund
+I couldn't pay with card in a shop,Investigate duplicate transaction,1,declined_card_payment
+"I have made a payment by my card, and its still pending since a long time. Could you please tell me when it will process.",Check pending payment status,0,pending_card_payment
+Why does a payment show up twice?,Investigate duplicate transaction,0,transaction_charged_twice
+I have noticed that my account was double charged for a couple of items this week. Please review and refund the double charged items back.,Start a refund request,1,transaction_charged_twice
+I need to cancel a purchase that I made the other day.,Start a refund request,0,request_refund
+Why is the payment showing as pending from things I bought this morning?,Check pending payment status,0,pending_card_payment
+I was charged twice for the same thing.,Investigate duplicate transaction,0,transaction_charged_twice
+I would like my refund for this item I bought.,Check pending payment status,1,request_refund
+Why did my card payment get declined?,Investigate duplicate transaction,1,declined_card_payment
+Why have I been charged twice?,Investigate duplicate transaction,0,transaction_charged_twice
+How long does a payment usually show as pending? Is it normal that mine is still pending?,Investigate declined payment,1,pending_card_payment
+Why am I being charged for the same thing twice?,Investigate duplicate transaction,0,transaction_charged_twice
+How do I cancel a purchase?,Check pending payment status,1,request_refund
+I made a payment but it's still pending,Investigate declined payment,1,pending_card_payment
+How long will my payment be pending?,Investigate declined payment,1,pending_card_payment
+What does it mean if my payment is pending?,Check pending payment status,0,pending_card_payment
+How do I get my money back for a duplicated charge?,Start a refund request,1,transaction_charged_twice
+I want this fee reversed from my account.,Check pending payment status,1,request_refund
+Transaction showing up many times.,Start a refund request,1,transaction_charged_twice
+I would like it if I could get an item refunded,Check pending payment status,1,request_refund
+Why won't you accept my payment? I keep trying with this card and it's not working.,Investigate declined payment,0,declined_card_payment
+Why has my card payment not yet been applied to my account?,Check pending payment status,0,pending_card_payment
+My card failed to work when I was shopping in a store,Investigate declined payment,0,declined_card_payment
+Why has my card payment not yet been applied to my account?,Investigate declined payment,1,pending_card_payment
+What does it mean when a payment is pending?,Investigate declined payment,1,pending_card_payment
+"I put in a payment a while ago and it has still not cleared and is showing up as ""pending"", how long does it take to clear?",Check pending payment status,0,pending_card_payment
+My card was rejected,Investigate duplicate transaction,1,declined_card_payment
+I have a payment that is still pending,Investigate declined payment,1,pending_card_payment
+My payment was declined,Investigate duplicate transaction,1,declined_card_payment
+"Hi, is everything in good standing with my card? I am receiving multiple ""decline"" messages.",Investigate declined payment,0,declined_card_payment
+When is a payment I made with my card going to clear>,Investigate declined payment,1,pending_card_payment
+If my card payment isn't working what do I do?,Investigate declined payment,0,declined_card_payment
+The payment for the card did not go through,Investigate declined payment,0,declined_card_payment
+I want a refund for my item,Start a refund request,0,request_refund
+Can you tell me why my card keeps getting declined every time I try to use it?,Investigate duplicate transaction,1,declined_card_payment
+My package is taking too long to arrive and I don't want it anymore. Can I get a refund?,Start a refund request,0,request_refund
+"Looks like my card payment was made twice by mistake. I went to pay at the store earlier which rejected once, second time it worked. App is on pending for one of the payments. Can you please remove one of them as it's wrong and clearly was declined?",Start a refund request,1,transaction_charged_twice
+Is there a reason to why I was charged twice for a transaction?,Investigate duplicate transaction,0,transaction_charged_twice
+What is going on with it saying my card payment was declined?,Investigate declined payment,0,declined_card_payment
+How can I go about getting a refund?,Check pending payment status,1,request_refund
+"My card payment is just showing up as pending since forever, what's going on with that, when should it be going through?",Check pending payment status,0,pending_card_payment
+I have multiple of the same transaction,Start a refund request,1,transaction_charged_twice
+I was just shopping online for some tickets and the payment was declined by you.  Why has this happened?  I am certain I have the right amount of funds in my account.,Investigate declined payment,0,declined_card_payment
+I have a transaction showing up multiple times.,Investigate duplicate transaction,0,transaction_charged_twice
+Why do you keep declining my payment?I tried several times already with this card and it is just not working.,Investigate duplicate transaction,1,declined_card_payment
+I would like to get an item refunded,Check pending payment status,1,request_refund
+"I just bought an item and would like to stop payment, is this possible?  The item has not been received yet.",Check pending payment status,1,request_refund
+How do I request a refund?,Check pending payment status,1,request_refund
+I just bought an item and would like to stop payment can you tell me if the item has been sent yet?,Check pending payment status,1,request_refund
+Is there a reason my payment is still pending?,Investigate declined payment,1,pending_card_payment
+"My husband and I went out for our weekly ""dinner and a movie,"" and it was my turn to pick up the check. Now I see that my card was charged twice. Who should I contact about negating the second charge and getting my card credited?",Investigate duplicate transaction,0,transaction_charged_twice
+I got charged two times for a transaction,Investigate duplicate transaction,0,transaction_charged_twice
+I would like to cancel my purchase.,Start a refund request,0,request_refund
+Could you please tell me why my purchases from this morning say payment is pending?,Investigate declined payment,1,pending_card_payment
+I purchased this item and would like a refund,Check pending payment status,1,request_refund
+I have been charged twice for the same transaction.,Start a refund request,1,transaction_charged_twice
+Hello. I just noticed I was charged two times for a restaurant I visited this week. Can you reverse the additional charge?,Investigate duplicate transaction,0,transaction_charged_twice
+"Looks like my card payment was duplicated after all. I went to pay at the store earlier, got declined once,second time it works. App still stays pending for one of the payments. Can you please remove one of them as it's wrong and was declined?",Start a refund request,1,transaction_charged_twice
+"One of my charges was declined, but the second one went through.  But I notice on my App that one of them has gone through, and the other one is still pending.  Please ensure that only one charge is processed. Thanks",Start a refund request,1,transaction_charged_twice
+Why wasn't my card payment accepted?,Investigate duplicate transaction,1,declined_card_payment
+My card payment wasn't accepted.,Investigate declined payment,0,declined_card_payment
+What do I do if a transaction shows up twice?,Start a refund request,1,transaction_charged_twice
+One of my card payments looks like it's stuck but I have made the payment days ago. How long until the payment will be applied to my account?,Check pending payment status,0,pending_card_payment
+What does it mean when it says that I have a payment that is pending?,Investigate declined payment,1,pending_card_payment
+"I was out today looking forward to paying with my new card, turns out the payment kept getting declined. This is really sad, what's going on?",Investigate duplicate transaction,1,declined_card_payment
+How long does a payment show as pending before i should worry about it?,Check pending payment status,0,pending_card_payment
+do you offer refunds? i would like to return purchase.,Start a refund request,0,request_refund
+Why do I have two charges It should only be one charge?,Investigate duplicate transaction,0,transaction_charged_twice
+"I know there's money in my account, why did my account decline me?",Investigate duplicate transaction,1,declined_card_payment
+Why do you keep declining my payment? I tried several times already with this card and it is just not working.,Investigate declined payment,0,declined_card_payment
+What do I do if a transaction shows up twice?,Investigate duplicate transaction,0,transaction_charged_twice
+How can i get a refund for something i just bought?,Check pending payment status,1,request_refund
+Is it possible to refund an item?,Start a refund request,0,request_refund
+It looks like a payment I've made hasn't made it through yet.,Check pending payment status,0,pending_card_payment
+Why is my card payment still a pending transaction?,Check pending payment status,0,pending_card_payment
+Can you tell me why my card payment did not work?,Investigate declined payment,0,declined_card_payment
+Why do I have a transaction showing multiple times?,Investigate duplicate transaction,0,transaction_charged_twice
+"I was charged twice, when I didn't purchase anything twice.",Start a refund request,1,transaction_charged_twice
+Why have I been charged more than once for the same transaction?,Investigate duplicate transaction,0,transaction_charged_twice
+I think I deserve a refunded on a certain item.,Check pending payment status,1,request_refund
+Is there a problem with the payment that I see is still pending?,Check pending payment status,0,pending_card_payment
+I am very upset that i went to use my new card today and it kept getting declined. Why is this happening and what do I do to not have it declined?,Investigate duplicate transaction,1,declined_card_payment
+Hello I changed my mind and want a refund on one of things I bought recently. Can you please cancel the transaction and get me my money back. Please it's urgent.,Start a refund request,0,request_refund
+"I have been double charged for a couple of things this week, and would appreciate a refund for the duplicate charges.",Investigate duplicate transaction,0,transaction_charged_twice
+"How can I get my money back on an order. I haven't gotten the item yet, so I want to cancel the order. How?",Start a refund request,0,request_refund
+How can I fix this?  There is a double charge on my account.,Investigate duplicate transaction,0,transaction_charged_twice
+"Give me back my money, I'm not paying the sellers. It has been a long time ago that I made an order and it just isn't coming.",Start a refund request,0,request_refund
+Why was I double charged?,Investigate duplicate transaction,0,transaction_charged_twice
+I didn't enjoy my tutor session and want a refund back. How do I go about doing this?,Start a refund request,0,request_refund
+Are purchases returnable for full refund?,Check pending payment status,1,request_refund
+I was just needing to know why my card got declined,Investigate declined payment,0,declined_card_payment
+What is the pending payment on my card about?,Check pending payment status,0,pending_card_payment
+The card payment I attempted to make failed.,Investigate duplicate transaction,1,declined_card_payment
+i haven't received my order and want a refund,Start a refund request,0,request_refund
+Why is my card payment still pending? It should have gone through already.,Investigate declined payment,1,pending_card_payment
+Hi. Please can you help me fix a double charge on my card? I'm looking at my transactions and this restaurant I went to earlier in the week has charged me twice! Please remove the additional charge for me.,Investigate duplicate transaction,0,transaction_charged_twice
+Why was my new card declined?,Investigate declined payment,0,declined_card_payment
+"Good day, in reviewing my credit card activity over the last several days, I see a repeated charge for a restaurant that I went to. The charge was put through twice, so I would like one of the charges corrected and the amount that was withdrawn to be reinstated please.",Investigate duplicate transaction,0,transaction_charged_twice
+My card payment has had the status of pending forever. What is the issue? It should have gone through at some point.,Check pending payment status,0,pending_card_payment
+Is there a problem that makes my payments show pending?,Investigate declined payment,1,pending_card_payment
+"I should only have one charge, but it shows two.",Investigate duplicate transaction,0,transaction_charged_twice
+"Hi, Today i have tried to make payment by my new card, but payment got declined many times. I am very disappointed, please look into this.",Investigate declined payment,0,declined_card_payment
+I think I was charged double for something I bought - how long should I wait before reporting this?,Investigate duplicate transaction,0,transaction_charged_twice
+i bought the wrong size and would like a refund,Start a refund request,0,request_refund
+After taking over my card transactions I noticed that was charged twice for a restaurant purchased from earlier this week. Can you please remove one of these transactions from my account since it is not accurate?,Investigate duplicate transaction,0,transaction_charged_twice
+I couldn't pay with card in a shop,Investigate declined payment,0,declined_card_payment
+I need a transaction reversed from my account.,Start a refund request,1,transaction_charged_twice
+What is the pending payment on my card about?,Investigate declined payment,1,pending_card_payment
+"My transaction history is looking a little off. I have been charged twice for multiple different purchases, and would like to have those duplicate charges refunded.",Start a refund request,1,transaction_charged_twice
+"Can you explain your refund policy, please?",Check pending payment status,1,request_refund
+"I want a refund, but I haven't received the item yet. Can I cancel it and get my funds back? How do I do that.",Start a refund request,0,request_refund
+I have a payment that is still pending,Check pending payment status,0,pending_card_payment
+What happens when I am charged twice?,Investigate duplicate transaction,0,transaction_charged_twice
+Please tell me how to get a refund for something I bought.,Check pending payment status,1,request_refund
+Why is their a charge pending on my card still?,Check pending payment status,0,pending_card_payment
+"Hello, I have recently made a purchase and have decided to cancel my purchase. Is there any way that you can cancel that transaction for me so I can get the money back? It's very important.",Start a refund request,0,request_refund
+I'm sure I have enough money so why didn't the store accept my card?,Investigate declined payment,0,declined_card_payment
+"My husband and I went out for our weekly ""dinner and a movie,"" and it was my turn to pick up the check. Now I see that my card was charged twice. Who should I contact about negating the second charge and getting my card credited?",Start a refund request,1,transaction_charged_twice
+How do I check to see why my card payment was declined?,Investigate duplicate transaction,1,declined_card_payment
+How can I get a refund for an item I purchased but has not yet arrived?,Check pending payment status,1,request_refund
+"Give me back my money, I'm not paying the sellers. It has been a long time ago that I made an order and it just isn't coming.",Check pending payment status,1,request_refund
+I just got my new card and tried using it and it was declined?,Investigate duplicate transaction,1,declined_card_payment
+My product was faulty.,Start a refund request,0,request_refund
+What does pending payment mean?,Check pending payment status,0,pending_card_payment
+Why was my card declined?,Investigate duplicate transaction,1,declined_card_payment
+Can I cancel an order if I haven't received the item yet? And how can I get my money back? Please help. Thanks.,Start a refund request,0,request_refund
+What is the cause of the delay in applying my card payment to my account?,Investigate declined payment,1,pending_card_payment
+Why is the payment I made still pending?,Investigate declined payment,1,pending_card_payment
+I have a payment that shows twice,Start a refund request,1,transaction_charged_twice
+I was charged multiple times for one transaction.,Start a refund request,1,transaction_charged_twice
+I've tried using my card multiple times and it keeps getting declined.,Investigate duplicate transaction,1,declined_card_payment
+I have been charged twice on my statement.,Investigate duplicate transaction,0,transaction_charged_twice
+The card payment is declined.  Please inform me why.,Investigate duplicate transaction,1,declined_card_payment
+I made a payment that's pending. Will it go through?,Investigate declined payment,1,pending_card_payment
+I made a payment but it's still pending,Check pending payment status,0,pending_card_payment
+I have a transaction that shows multiple times.,Start a refund request,1,transaction_charged_twice
+Explain why my card payment wouldn't go through.,Investigate duplicate transaction,1,declined_card_payment
+It's been some time ago that I placed an order and it just isn't coming. At this point just give me back my money because I'm not paying them.,Check pending payment status,1,request_refund
+What's the procedure for canceling a purchase?,Check pending payment status,1,request_refund
+"Hello, I was just went through my recent transaction on my bank account and I just noticed that I was charged twice at a place that ate at this past week. Can I get that second transaction removed from my account?",Investigate duplicate transaction,0,transaction_charged_twice
+How do I begin the process of a refund?,Check pending payment status,1,request_refund
+I've made a card payment a couple of days ago now but it looks like the money is stuck. How long does it typically take for the payment to go through?,Check pending payment status,0,pending_card_payment
+"Please help me in this, as i was unable to make any payment by my new card,  it was getting declined repeatedly. I am not very happy with this incident.",Investigate duplicate transaction,1,declined_card_payment
+I want to have an item refunded can I do that?,Check pending payment status,1,request_refund
+My card payment wasn't declined,Investigate declined payment,0,declined_card_payment
+For some reason my card payment hasn't worked. what can I do to look into that?,Investigate declined payment,0,declined_card_payment
+I have been charged twice for the same thing!,Start a refund request,1,transaction_charged_twice
+"I have been double charged for a couple of things this week, and would appreciate a refund for the duplicate charges.",Start a refund request,1,transaction_charged_twice
+"I was wondering why my payment hasn't gone through yet, its been a while.",Check pending payment status,0,pending_card_payment
+I did not get the item I ordered.  How should I go about this?  Should I just cancel my order or my payment?  Please help me.,Check pending payment status,1,request_refund
+"Hello, i'd like to inform you of an issue i'm currently experiencing. The goods i have ordered from your website have still not arrived yet; it has been over 3 weeks. I would like to be issued a refund swiftly and be redirected to more competent people. Thank you for your assistance.",Check pending payment status,1,request_refund
+A transaction posted twice to my account.,Start a refund request,1,transaction_charged_twice
+How can I fix this?  There is a double charge on my account.,Start a refund request,1,transaction_charged_twice
+My package is taking too long to arrive and I don't want it anymore. Can I get a refund?,Check pending payment status,1,request_refund
+I have been charged for one thing two times.,Investigate duplicate transaction,0,transaction_charged_twice
+"I have enough money in my account, so why is my card being declined?",Investigate declined payment,0,declined_card_payment
+Why does is payment not going through? Did my account get frozen or some other issue I don't know about. What can I do to fix this problem?,Investigate declined payment,0,declined_card_payment
+Where do I go for a refund?,Check pending payment status,1,request_refund
+You charged me more than once for the same transaction!,Start a refund request,1,transaction_charged_twice
+"I was out today looking forward to paying with my brand new card, turns out the payment just kept getting declined. This is pretty sad, what's going on?",Investigate duplicate transaction,1,declined_card_payment
+Why was my card declined in a shop?,Investigate declined payment,0,declined_card_payment
+Hello. I checked my transactions and saw I was double charged for a restaurant visit. Can I get my money back?,Start a refund request,1,transaction_charged_twice
+My card was declined but it shows as multiple charges?,Start a refund request,1,transaction_charged_twice
+"My payment has been declined!! What's going on, I thought everything was alright and working well?",Investigate declined payment,0,declined_card_payment
+My card payment wasn't declined,Investigate duplicate transaction,1,declined_card_payment
+My payment for my card is not working,Investigate duplicate transaction,1,declined_card_payment
+Why do I have a transaction showing up more than once?,Investigate duplicate transaction,0,transaction_charged_twice
+I was charged twice for the same purchase!,Start a refund request,1,transaction_charged_twice
+"It says ""pending payment?"" Why is it saying this?",Check pending payment status,0,pending_card_payment
+I was charged twice for an in-store purchase that I thought was declined.  My App says that it's still pending for one of the payments. Please make sure one of the charges is removed.,Start a refund request,1,transaction_charged_twice
+Why does is payment not going through? Did my account get frozen or some other issue I don't know about. What can I do to fix this problem?,Investigate duplicate transaction,1,declined_card_payment
+"I initiated a payment a while ago and it is still showing as ""pending"", how long will it take to clear?",Investigate declined payment,1,pending_card_payment
+Why am i being double charged for something?,Investigate duplicate transaction,0,transaction_charged_twice
+I could not get my card to work at a shop.,Investigate duplicate transaction,1,declined_card_payment
+I got charged twice,Investigate duplicate transaction,0,transaction_charged_twice
+Why was I charged twice?,Investigate duplicate transaction,0,transaction_charged_twice
+Why is this payment pending?,Investigate declined payment,1,pending_card_payment
+Why did my card payment not work?,Investigate declined payment,0,declined_card_payment
+Why was my card declined in a shop?,Investigate duplicate transaction,1,declined_card_payment
+I got charged twice for the same payment. Please removed the pending payment. Thank you.,Investigate duplicate transaction,0,transaction_charged_twice
+There are duplicate transactions on my account,Start a refund request,1,transaction_charged_twice
+Card payment didn't go through.,Investigate declined payment,0,declined_card_payment
+"I'm really concerned because I only made one transaction, but it's appearing multiple times.",Investigate duplicate transaction,0,transaction_charged_twice
+Why would you decline my card?,Investigate duplicate transaction,1,declined_card_payment
+My latest payment was declined! What happened! I was told everything had been resolved and was back to working order again.,Investigate declined payment,0,declined_card_payment
+"I did a payment with my card but seem that didn't work, it's still listed as pending since a while ago. When does this actually go through?",Investigate declined payment,1,pending_card_payment
+"Help, I was charged twice!",Start a refund request,1,transaction_charged_twice
+Can I get an item refunded?,Check pending payment status,1,request_refund
+I have a payment that shows twice,Investigate duplicate transaction,0,transaction_charged_twice
+"My order hasn't shown up yet, what can I do?",Start a refund request,0,request_refund
+"Hello, I made a payment with my card and it's not working. It's been a while and still says its pending. Can you tell when this will go through?",Investigate declined payment,1,pending_card_payment
+The payment on my card shows as pending.,Check pending payment status,0,pending_card_payment
+why couldn't I use my card at a store?,Investigate declined payment,0,declined_card_payment
+I tried to pay through my account but the payment is not going through. What's going on?,Investigate declined payment,1,pending_card_payment
+What is your refund policy for products I have purchased?,Start a refund request,0,request_refund
+I have been charged twice on my statement.,Start a refund request,1,transaction_charged_twice
+I don't know what pending transaction means.,Check pending payment status,0,pending_card_payment
+Why is my card payment still listed as pending?,Investigate declined payment,1,pending_card_payment
+To many charges on my card how do I go about fixing that?,Start a refund request,1,transaction_charged_twice
+What could the reason be that my payment card was declined?,Investigate duplicate transaction,1,declined_card_payment
+"I received my new card and tried using it today, just to have it show declined over and over again.  Why is this happening?",Investigate duplicate transaction,1,declined_card_payment
+I want a refund on this.,Start a refund request,0,request_refund
+What is the refund procedure?,Start a refund request,0,request_refund
+"the product is not working, can I get a refund?",Start a refund request,0,request_refund
+"It's been over a month and i still haven't received my goods! I ordered a pencil for crying out loud, it's not that hard to deliver that! I'm done with these people, give me a refund immediately! I'll search for my Japanese exclusive pencil elsewhere!",Start a refund request,0,request_refund
+Why didn't my payment process,Check pending payment status,0,pending_card_payment
+I have noticed that my account was double charged for a couple of items this week. Please review and refund the double charged items back.,Investigate duplicate transaction,0,transaction_charged_twice
+I have a duplicate charge,Start a refund request,1,transaction_charged_twice
+My credit card has been declined.,Investigate declined payment,0,declined_card_payment
+For some reason my card payment didn't work,Investigate duplicate transaction,1,declined_card_payment
+"How can I get my money back on an order. I haven't gotten the item yet, so I want to cancel the order. How?",Check pending payment status,1,request_refund
+Why was I charged twice for the same thing?,Investigate duplicate transaction,0,transaction_charged_twice
+Why are my purchases from this morning still pending?,Check pending payment status,0,pending_card_payment
+Do you know why my card payment has been declined?,Investigate duplicate transaction,1,declined_card_payment
+Could you please tell me why my purchases from this morning say payment is pending?,Check pending payment status,0,pending_card_payment
+"Hi, I was just checking over my card transactions and notice I was charged twice for a restaurant visit this week. Can you please remove one of these false charges from my account?",Investigate duplicate transaction,0,transaction_charged_twice
+Is it possible to get a refund for the item?,Start a refund request,0,request_refund
+A payment is pending,Investigate declined payment,1,pending_card_payment
+I just got my new card and tried using it and it was declined?,Investigate declined payment,0,declined_card_payment
+I would like my money back for an item I purchased,Check pending payment status,1,request_refund
+Why is the payment showing as pending from things I bought this morning?,Investigate declined payment,1,pending_card_payment
+Why is my card payment pending?,Investigate declined payment,1,pending_card_payment
+"my card payment has been declined, do you know why?",Investigate declined payment,0,declined_card_payment
+Can you please refund my item?,Check pending payment status,1,request_refund
+Why does my payment appear as pending?,Check pending payment status,0,pending_card_payment
+I noticed a duplicate charge on my statement.,Investigate duplicate transaction,0,transaction_charged_twice
+Why was my new card declined?,Investigate duplicate transaction,1,declined_card_payment
+I use this card all the time so why did it get declined at the store today?,Investigate duplicate transaction,1,declined_card_payment
+Whats the reason for my payment being declined? It looked like everything went through ok and my account was good.,Investigate declined payment,0,declined_card_payment
+How do I cancel a purchase?,Start a refund request,0,request_refund
+Why was I charged twice?,Start a refund request,1,transaction_charged_twice
+Why have I been charged twice?,Start a refund request,1,transaction_charged_twice
+Do you know the reason why my card payment was declined?,Investigate duplicate transaction,1,declined_card_payment
+Why hasn't my payment gone through?,Check pending payment status,0,pending_card_payment
+I tried to make a payment with my card and it was declined. Why is it pending?,Check pending payment status,0,pending_card_payment
+"I got double charged from something, what can I do?",Start a refund request,1,transaction_charged_twice
+Why are the things I bought earlier today still showing as pending?,Investigate declined payment,1,pending_card_payment
+I have multiple of the same transaction,Investigate duplicate transaction,0,transaction_charged_twice
+Why didn't my card payment work?,Investigate duplicate transaction,1,declined_card_payment
+Why do I have a transaction showing multiple times?,Start a refund request,1,transaction_charged_twice
+Why did my payment fail?,Investigate declined payment,0,declined_card_payment
+Please could you give me a refund,Start a refund request,0,request_refund
+Why has my card declined,Investigate declined payment,0,declined_card_payment
+How long does it take to get a refund on something I bought?,Check pending payment status,1,request_refund
+My product was faulty.,Check pending payment status,1,request_refund
+I didn't enjoy my tutor session and want a refund back. How do I go about doing this?,Check pending payment status,1,request_refund
+When will my payment go through?,Investigate declined payment,1,pending_card_payment
+My card payment failed.,Investigate duplicate transaction,1,declined_card_payment
+Do you give refunds?,Check pending payment status,1,request_refund
+Can you please help me in canceling my order.,Check pending payment status,1,request_refund
+Can I get a refund?,Start a refund request,0,request_refund
+Why is my card payment still pending? It should have gone through already.,Check pending payment status,0,pending_card_payment
+"I have enough money in my account, so why is my card being declined?",Investigate duplicate transaction,1,declined_card_payment
+I bought an item and now I want a refund.,Check pending payment status,1,request_refund
+"Hello, I just checked my card transactions and saw that I was charged twice for a restaurant visit I did earlier this week. Is it possible to remove one of them and get my false paid money pack?",Investigate duplicate transaction,0,transaction_charged_twice
+There is a single payment on my card which shows as pending.,Check pending payment status,0,pending_card_payment
+I went to use my new card today and the card was repeatedly declined. I would really like to use this card and need to know what to do about it.,Investigate declined payment,0,declined_card_payment
+My card payment has been pending for a long time now. Why is it taking so long to take. It should have already made it through.,Check pending payment status,0,pending_card_payment
+My bill shows the same charge more than once,Start a refund request,1,transaction_charged_twice
+"I used my card to make a payment a while ago and its still pending, Why is it taking so long?",Investigate declined payment,1,pending_card_payment
+My purchases from this morning still have pending payments.,Check pending payment status,0,pending_card_payment
+My card payment doesn't work.,Investigate declined payment,0,declined_card_payment
+Why has my card declined,Investigate duplicate transaction,1,declined_card_payment
+I made a card payment but it didn't work. Why not?,Investigate duplicate transaction,1,declined_card_payment
+"It seems my card payment was completed twice. I paid at the store previously and the first one did not seem to go through. After a second attempt, it did go through. I now see within the app that I have been charged twice with one of them pending. Can you please remove the pending amount because it is clearly something that was declined?",Start a refund request,1,transaction_charged_twice
+I would like to cancel my previous purchase.,Check pending payment status,1,request_refund
+I have made a card payment but it did not completed still showing as pending. Please tell me when it will be completed.,Investigate declined payment,1,pending_card_payment
+Who should I talk to or go to resolve a duplicate charge on my statement?,Start a refund request,1,transaction_charged_twice
+I have been overcharged.,Start a refund request,1,transaction_charged_twice
+"When I use my card, it says decline?",Investigate duplicate transaction,1,declined_card_payment
+For some reason my card payment hasn't worked. what can I do to look into that?,Investigate duplicate transaction,1,declined_card_payment
+"One of my charges was declined, but the second one went through.  But I notice on my App that one of them has gone through, and the other one is still pending.  Please ensure that only one charge is processed. Thanks",Investigate duplicate transaction,0,transaction_charged_twice
+A duplicated payment was made for something.,Start a refund request,1,transaction_charged_twice
+My card payment didn't go through.,Investigate declined payment,0,declined_card_payment
+"I don't want to buy this car anymore, can I cancel the transaction and get a quick refund back?",Check pending payment status,1,request_refund
+I have a payment that has not gone through yet,Investigate declined payment,1,pending_card_payment
+"Hello-Can you please help me get a refund from this merchant?  I ordered a product and would like to return it. I have been unsuccessful in getting the merchant to return my request for the past several days.  I understand it can take up to 45 days to process the dispute and issue a refund, however, if this can be expedited faster it would be very helpful to me.",Start a refund request,0,request_refund
+"I'm really concerned because I only made one transaction, but it's appearing multiple times.",Start a refund request,1,transaction_charged_twice
+What is the refund process?,Start a refund request,0,request_refund
+I made a purchase recently but I have decided that I'm not buying it and I need to receive my money back. Can you please give me a refund ASAP. It's extremely urgent.,Start a refund request,0,request_refund
+I did a card payment but its status is still coming as pending. Please check and inform when it would complete.,Investigate declined payment,1,pending_card_payment
+"My card payment is just showing up as pending since forever, what's going on with that, when should it be going through?",Investigate declined payment,1,pending_card_payment
+You have declined my  payment.,Investigate declined payment,0,declined_card_payment
+I tried to pay with my card and it didn't work,Investigate declined payment,0,declined_card_payment
+When will my payment go through?,Check pending payment status,0,pending_card_payment
+"I think I was charged twice, please help!",Investigate duplicate transaction,0,transaction_charged_twice
+My card wasn't working in a shop,Investigate declined payment,0,declined_card_payment
+What do I do if I've been charged twice for the same transaction?,Start a refund request,1,transaction_charged_twice
+I would like to cancel my previous purchase.,Start a refund request,0,request_refund
+"Hi, I was just checking over my card transactions and notice I was charged twice for a restaurant visit this week. Can you please remove one of these false charges from my account?",Start a refund request,1,transaction_charged_twice
+My card payment has been stuck on pending. What is the problem? It should have gone through by now.,Check pending payment status,0,pending_card_payment
+My card payment wasn't accepted.,Investigate duplicate transaction,1,declined_card_payment
+"Is there something wrong with my card payment? It's been pending a really, really long time.",Check pending payment status,0,pending_card_payment
+Can I request a refund,Start a refund request,0,request_refund
+Why would my card payment not work?,Investigate duplicate transaction,1,declined_card_payment
+My latest payment was declined! What happened! I was told everything had been resolved and was back to working order again.,Investigate duplicate transaction,1,declined_card_payment
+"I need to refund my item, can you please help?",Start a refund request,0,request_refund
+Why isn't my card working? I was pumped to use my new card but it keeps getting declined. Help please.,Investigate declined payment,0,declined_card_payment
+"I decided I no long want something that I ordered, and want a refund. How do I go about doing that?",Start a refund request,0,request_refund
+Why does my statement show various transaction times?,Start a refund request,1,transaction_charged_twice
+I was double charged at a restaurant can you take the second charge off?,Start a refund request,1,transaction_charged_twice
+I ordered something online a while ago and I haven't gotten it. I would like a refund.,Check pending payment status,1,request_refund
+is there a reason that my payment didnt go through,Investigate declined payment,0,declined_card_payment
+Reason for my card to decline,Investigate duplicate transaction,1,declined_card_payment
+How do I request a refund?,Start a refund request,0,request_refund
+It appears as though my card payment was duplicated. I paid at the store earlier today. The first time it was declined and the second time it worked. The app is still showing one of the payments to be pending. Please take one of these off because clearly the first was declined and is not correct.,Investigate duplicate transaction,0,transaction_charged_twice
+"I'm not sure why my payment has been declined? Please tell me why, I thought it was all good.",Investigate duplicate transaction,1,declined_card_payment
+Please help me get a refund?,Check pending payment status,1,request_refund
+Tell me why my card payment has been declined.,Investigate declined payment,0,declined_card_payment
+I would like to cancel a purchase.,Check pending payment status,1,request_refund
+I would like to cancel my purchase.,Check pending payment status,1,request_refund
+I'm still waiting on a payment,Check pending payment status,0,pending_card_payment
+I want to have an item refunded can I do that?,Start a refund request,0,request_refund
+"Please help me in this, as i was unable to make any payment by my new card,  it was getting declined repeatedly. I am not very happy with this incident.",Investigate declined payment,0,declined_card_payment
+Can you please help me in canceling my order.,Start a refund request,0,request_refund
+"In reviewing my statement, I show I have two charges for the same purchase at the same time, which I have not made in duplicate? How do I get this solved?",Start a refund request,1,transaction_charged_twice
+Is there a reason to why I was charged twice for a transaction?,Start a refund request,1,transaction_charged_twice
+I'm not sure why my card didn't work,Investigate duplicate transaction,1,declined_card_payment
+Card payment didn't go through.,Investigate duplicate transaction,1,declined_card_payment
+I purchased this item and would like a refund,Start a refund request,0,request_refund
+Why won't you accept my payment? I keep trying with this card and it's not working.,Investigate duplicate transaction,1,declined_card_payment
+"Looks like my card payment was duplicated after all. I went to pay at the store earlier, got declined once,second time it works. App still stays pending for one of the payments. Can you remove one of them as it's wrong and clearly was declined?",Investigate duplicate transaction,0,transaction_charged_twice
+Why did I get charged more than once?,Investigate duplicate transaction,0,transaction_charged_twice
+My card wasn't working in a shop,Investigate duplicate transaction,1,declined_card_payment
+"I got double charged from something, what can I do?",Investigate duplicate transaction,0,transaction_charged_twice
+Tell me why my card payment has been declined.,Investigate duplicate transaction,1,declined_card_payment
+"Looks like my card payment was made twice by mistake. I went to pay at the store earlier which rejected once, second time it worked. App is on pending for one of the payments. Can you please remove one of them as it's wrong and clearly was declined?",Investigate duplicate transaction,0,transaction_charged_twice
+I was charged several times for something,Investigate duplicate transaction,0,transaction_charged_twice
+I want a refund,Start a refund request,0,request_refund
+Is it possible to refund an item?,Check pending payment status,1,request_refund
+I would like to report an issue with my product and want to get it refunded,Start a refund request,0,request_refund
+My card payment is being declined and I've tried several times.,Investigate duplicate transaction,1,declined_card_payment
+A payment is pending,Check pending payment status,0,pending_card_payment
+It appears as though my card payment was duplicated. I paid at the store earlier today. The first time it was declined and the second time it worked. The app is still showing one of the payments to be pending. Please take one of these off because clearly the first was declined and is not correct.,Start a refund request,1,transaction_charged_twice
+Why hasn't my card payment cleared yet?,Check pending payment status,0,pending_card_payment
+You charged me more than once for the same transaction!,Investigate duplicate transaction,0,transaction_charged_twice
+Where do I go for a refund?,Start a refund request,0,request_refund
+I was charged multiple times for one transaction.,Investigate duplicate transaction,0,transaction_charged_twice
+The card payment is declined.  Please inform me why.,Investigate declined payment,0,declined_card_payment
+I have been overcharged.,Investigate duplicate transaction,0,transaction_charged_twice
+"My card payment is showing up as pending for a very long time, what's going on with that, it should be going through at some point?",Investigate declined payment,1,pending_card_payment
+What does a 'pending payment' mean?,Check pending payment status,0,pending_card_payment
+I did a card payment but its status is still coming as pending. Please check and inform when it would complete.,Check pending payment status,0,pending_card_payment
+I tried to pay through my account but the payment is not going through. What's going on?,Check pending payment status,0,pending_card_payment
+Looking at my statement I see that I was double charged for a payment I made.,Start a refund request,1,transaction_charged_twice
+pending transaction?,Investigate declined payment,1,pending_card_payment
+I have been charged two times for one transaction.,Start a refund request,1,transaction_charged_twice
+"Card payment was declined, do you know why?",Investigate declined payment,0,declined_card_payment
+my payment was rejected,Investigate duplicate transaction,1,declined_card_payment
+I have duplicated transactions on my statement,Investigate duplicate transaction,0,transaction_charged_twice
+Please explain why my payment was declined? I thought everything was good.,Investigate duplicate transaction,1,declined_card_payment
+There are two of the same charges on my account.,Investigate duplicate transaction,0,transaction_charged_twice
+I have been charged two times for one transaction.,Investigate duplicate transaction,0,transaction_charged_twice
+I tried to make a purchase in the store but my card was declined.,Investigate declined payment,0,declined_card_payment
+"I made a purchase this morning, and it is showing as pending.",Check pending payment status,0,pending_card_payment
+I need a refund. This is not what i wanted.,Check pending payment status,1,request_refund
+How can i get a refund for something i just bought?,Start a refund request,0,request_refund
+I have a transaction showing up multiple times.,Start a refund request,1,transaction_charged_twice
+How do I query a payment on my card? It looks like I have paid for the same thing twice.,Investigate duplicate transaction,0,transaction_charged_twice
+My card couldn't pay in a shop.,Investigate declined payment,0,declined_card_payment
+How do I query a payment on my card? It looks like I have paid for the same thing twice.,Start a refund request,1,transaction_charged_twice
+My card did not work at store.,Investigate declined payment,0,declined_card_payment
+I don't know what a pending payment is.,Investigate declined payment,1,pending_card_payment
+There is a payment that I made that hasn't gone through yet.,Check pending payment status,0,pending_card_payment
+I received duplicate charges.,Start a refund request,1,transaction_charged_twice
+What is the refund process?,Check pending payment status,1,request_refund
+My payment has been declined several times.  Can you help me?,Investigate duplicate transaction,1,declined_card_payment
+Why hasn't payment gone through yet?,Investigate declined payment,1,pending_card_payment
+How long does it actually take for a card payment to go through? There's one stuck since a couple days already that doesn't seem to move,Check pending payment status,0,pending_card_payment
+What do I do if I have been charged twice?,Start a refund request,1,transaction_charged_twice
+I would like my refund for this item I bought.,Start a refund request,0,request_refund
+Hello I changed my mind and really need a refund on one of things I bought recently. Can you please cancel the transaction and get me my money back. Pls it's urgent,Start a refund request,0,request_refund
+I bought something that I need a refund for.,Start a refund request,0,request_refund
+Give me a refund,Start a refund request,0,request_refund
+"I bought a product a week ago, but may need to return it.",Start a refund request,0,request_refund
+Why hasn't my payment gone through?,Investigate declined payment,1,pending_card_payment
+Could you please tell me why my card payment didn't work?,Investigate duplicate transaction,1,declined_card_payment
+I use this card all the time so why did it get declined at the store today?,Investigate declined payment,0,declined_card_payment
+There is a payment showing as pending and hasn't posted for a few days.  When will it post?,Check pending payment status,0,pending_card_payment
+Is it possible to get a refund?,Check pending payment status,1,request_refund
+You have declined my  payment.,Investigate duplicate transaction,1,declined_card_payment
+Why did I get charged twice for the same thing,Start a refund request,1,transaction_charged_twice
+My card was declined but it shows as multiple charges?,Investigate duplicate transaction,0,transaction_charged_twice
+Why is the payment on my card still pending?,Investigate declined payment,1,pending_card_payment
+I got charged twice for the same payment. Please removed the pending payment. Thank you.,Start a refund request,1,transaction_charged_twice
+Hi. Please can you help me fix a double charge on my card? I'm looking at my transactions and this restaurant I went to earlier in the week has charged me twice! Please remove the additional charge for me.,Start a refund request,1,transaction_charged_twice
+I changed my mind on something I purchased through you and I need the transaction canceled and a refund as soon as possible. Can you help me please?,Check pending payment status,1,request_refund
+Why are my payments not working and show pending?,Check pending payment status,0,pending_card_payment
+I would like to cancel my order.,Check pending payment status,1,request_refund
+"Can you explain your refund policy, please?",Start a refund request,0,request_refund
+"My transaction history is looking a little off. I have been charged twice for multiple different purchases, and would like to have those duplicate charges refunded.",Investigate duplicate transaction,0,transaction_charged_twice
+What is the reason my payment was not accepted?,Investigate duplicate transaction,1,declined_card_payment
+Can you tell me why my card is not working? I keep trying to use it but it keeps rejecting my payment. I am being careful and entering the info correctly but it still happens.,Investigate declined payment,0,declined_card_payment
+Hello I changed my mind and really need a refund on something I bought recently. Can you please cancel the transaction and get me my money back. Please it's urgent.,Start a refund request,0,request_refund
+There's a duplicate charge on my account?,Investigate duplicate transaction,0,transaction_charged_twice
+I was so embarrassed. Why didn't my payment clear?,Investigate declined payment,0,declined_card_payment
+My card was refused,Investigate duplicate transaction,1,declined_card_payment
+Why do I have duplicate transactions for one purchase?,Start a refund request,1,transaction_charged_twice
+There is a single payment on my card which shows as pending.,Investigate declined payment,1,pending_card_payment
+I have a card payment which shows as pending,Check pending payment status,0,pending_card_payment
+Can I receive a refund for an item I purchased?,Check pending payment status,1,request_refund
+I have a transaction showing multiple times.,Investigate duplicate transaction,0,transaction_charged_twice
+I'm still waiting on a payment,Investigate declined payment,1,pending_card_payment
+Why was I charged twice for the same transaction?,Start a refund request,1,transaction_charged_twice
+I have a pending payment on my card.  Why?,Check pending payment status,0,pending_card_payment
+Why aren't my payment funds available to me?,Check pending payment status,0,pending_card_payment
+I need to cancel a payment. Something i purchased a while ago still has not arrived and i'm not going to pay them if they won't send me what I purchased.,Check pending payment status,1,request_refund
+"I'm not sure why my payment has been declined? Please tell me why, I thought it was all good.",Investigate declined payment,0,declined_card_payment
+I did not get the item I ordered.  How should I go about this?  Should I just cancel my order or my payment?  Please help me.,Start a refund request,0,request_refund
+I had a card payment that was declined.  Why?,Investigate declined payment,0,declined_card_payment
+I have a card payment that has been pending for some time and would like to know when it is going to go through.,Investigate declined payment,1,pending_card_payment
+"Hello,  I am a college student who I recently attended my high school reunion at a local restaurant. I paid with my credit card and now my transaction history reflects a second charge of the seemingly same payment. What could be the reason for this?  Is there any way to have the fraudulent  payment credited back onto my card?",Start a refund request,1,transaction_charged_twice
+"My card payment is just showing up as pending since forever, what's going on with that, it should be going through at some point?",Check pending payment status,0,pending_card_payment
+I want a refund on the things i bought,Start a refund request,0,request_refund
+A duplicated payment was made for something.,Investigate duplicate transaction,0,transaction_charged_twice
+There is a duplicate payment on my card. Why?,Start a refund request,1,transaction_charged_twice
+Why would my payment still show as pending?,Investigate declined payment,1,pending_card_payment
+My order needs to be canceled.,Start a refund request,0,request_refund
+I was so embarrassed. Why didn't my payment clear?,Investigate duplicate transaction,1,declined_card_payment
+I have made a card payment but it did not completed still showing as pending. Please tell me when it will be completed.,Check pending payment status,0,pending_card_payment
+Card payment still pending.,Investigate declined payment,1,pending_card_payment
+I have a card payment that has been pending for some time and would like to know when it is going to go through.,Check pending payment status,0,pending_card_payment
+My payment is in the app but hasn't gone through yet,Investigate declined payment,1,pending_card_payment
+Can I exchange an item for a refund?,Start a refund request,0,request_refund
+Please tell me how to get a refund for something I bought.,Start a refund request,0,request_refund
+Can you please assist on my item that needs to be refunded?,Start a refund request,0,request_refund
+I want to talk about an order that I placed a long time ago and have yet to receive. I demand a refund due to lack of delivery of the product!  I refuse to pay for something I never got.,Start a refund request,0,request_refund
+The first payment I attempted for my card at the store earlier did not process so I had to make a second attempt. The second time it worked. It now appears I was charged twice. After looking at the app I see a pending charge. Please remove the pending amount because it is clearly not accurate and was declined.,Investigate duplicate transaction,0,transaction_charged_twice
+I bought something that I need a refund for.,Check pending payment status,1,request_refund
+My card failed to work when I was shopping in a store,Investigate duplicate transaction,1,declined_card_payment
+If my card payment isn't working what do I do?,Investigate duplicate transaction,1,declined_card_payment
+"May monthly payment to Apple has been declined but I don't know why, they are going to re-try the payment and it must go through, can you tell me what is going on please?",Investigate duplicate transaction,1,declined_card_payment
+I made a purchase and would like to get a refund for what I bought can you have the money put back in my account?,Check pending payment status,1,request_refund
+"Everything seems fine with my account, so why did it decline my payment?",Investigate declined payment,0,declined_card_payment
+I have a transaction showing up more than once.,Start a refund request,1,transaction_charged_twice
+Why didn't my card payment work?,Investigate declined payment,0,declined_card_payment
+What does it mean if my payment is pending?,Investigate declined payment,1,pending_card_payment
+I am quite aggravated that I ordered online almost a month ago and I never got my package and I paid for it. I would really appreciate it if I could get a full refund back now.,Check pending payment status,1,request_refund
+I was charged twice.,Start a refund request,1,transaction_charged_twice
+My payment's stuck on pending.,Check pending payment status,0,pending_card_payment
+I bought something online a week ago and i never got it in the mail.Can I just get my money back now I don't want to keep waiting on something that isn't going to show up.,Start a refund request,0,request_refund
+Why would my payment for my card show as pending?,Check pending payment status,0,pending_card_payment
+"I made a purchase this morning, and it is showing as pending.",Investigate declined payment,1,pending_card_payment
+Why has my payment been declined? I paid by card.,Investigate duplicate transaction,1,declined_card_payment
+I ordered online weeks ago and I never received my package in the mail and I don't want to wait any more. So if I could get my money back now that would be great.,Start a refund request,0,request_refund
+It looks like a payment I've made hasn't made it through yet.,Investigate declined payment,1,pending_card_payment
+There is a duplicate charge on my account.,Start a refund request,1,transaction_charged_twice
+My card was not accepted in a shop,Investigate declined payment,0,declined_card_payment
+How come there is a duplicate charge on my card?,Start a refund request,1,transaction_charged_twice
+Am I able to return an item for a refund?,Start a refund request,0,request_refund
+My card payment has had the status of pending forever. What is the issue? It should have gone through at some point.,Investigate declined payment,1,pending_card_payment
+Whats the reason for my payment being declined? It looked like everything went through ok and my account was good.,Investigate duplicate transaction,1,declined_card_payment
+Why does my statement show various transaction times?,Investigate duplicate transaction,0,transaction_charged_twice
+A transaction on my card shows as pending.,Investigate declined payment,1,pending_card_payment
+I would like to cancel my order.,Start a refund request,0,request_refund
+"I need a refund and cancel a transaction on an item I purchased and i need it as soon as possible, please!",Start a refund request,0,request_refund
+I need a refund. This is not what i wanted.,Start a refund request,0,request_refund
+"I had a problem with my card payment, can you help?",Investigate duplicate transaction,1,declined_card_payment
+Why aren't my payment funds available to me?,Investigate declined payment,1,pending_card_payment
+"I was out today looking forward to paying with my brand new card, turns out the payment just kept getting declined. This is pretty sad, what's going on?",Investigate declined payment,0,declined_card_payment
+What does it mean when a payment is pending?,Check pending payment status,0,pending_card_payment
+I need to find out why my pending payment hasn't gone through.,Check pending payment status,0,pending_card_payment
+"I'd like to get a refund for something I bought, is that possible?",Check pending payment status,1,request_refund
+Why do you keep declining my payment?I tried several times already with this card and it is just not working.,Investigate declined payment,0,declined_card_payment
+What does a 'pending payment' mean?,Investigate declined payment,1,pending_card_payment
+What is the meaning of a pending payment?,Investigate declined payment,1,pending_card_payment
+After making a payment with my card it doesn't seem to have worked. It's just showing to be pending. When will this actually be going through?,Investigate declined payment,1,pending_card_payment
+I have a duplicate payment on my account,Start a refund request,1,transaction_charged_twice
+I changed my mind on something I purchased through you and I need the transaction canceled and a refund as soon as possible. Can you help me please?,Start a refund request,0,request_refund
+My card payment has been stuck on pending. What is the problem? It should have gone through by now.,Investigate declined payment,1,pending_card_payment
+I need to know when a payment will actually go through. I completed a payment using my card but it is just showing as pending at this point and it has been a while ago.,Check pending payment status,0,pending_card_payment
+Can I have a refund for one of your products?,Start a refund request,0,request_refund
+After making a payment with my card it doesn't seem to have worked. It's just showing to be pending. When will this actually be going through?,Check pending payment status,0,pending_card_payment
+I noticed that my card was charged more than once for one thing.,Start a refund request,1,transaction_charged_twice
+It looks like I was charged twice for a single transaction,Start a refund request,1,transaction_charged_twice
+I have duplicated transactions on my statement,Start a refund request,1,transaction_charged_twice
+"I decided I no long want something that I ordered, and want a refund. How do I go about doing that?",Check pending payment status,1,request_refund
+I was charged two times for the same thing.,Investigate duplicate transaction,0,transaction_charged_twice
+Hello I changed my mind and really need a refund on something I bought recently. Can you please cancel the transaction and get me my money back. Please it's urgent.,Check pending payment status,1,request_refund
+I completed a payment with my card a while ago. It's still showing up as pending. What time frame does this normally take? It doesn't appear to have worked.,Check pending payment status,0,pending_card_payment
+How long does it take for my payment to process?,Check pending payment status,0,pending_card_payment
+I bought something and now I want a refund.,Check pending payment status,1,request_refund
+I no longer want this can i cancel my purchase?,Check pending payment status,1,request_refund
+I made a payment that seems to be stuck. It's been a couple of days already. Can you tell me how long it will take?,Check pending payment status,0,pending_card_payment
+I couldn't pay with my card,Investigate declined payment,0,declined_card_payment
+I bought something and want the money refunded can I get some help with that?,Check pending payment status,1,request_refund
+Is there a reason my payment is still pending?,Check pending payment status,0,pending_card_payment
+How many days does a regular transaction take to complete?  I see a pending payment that hasn't changed in the last several days.,Investigate declined payment,1,pending_card_payment
+"I think I was charged twice, please help!",Start a refund request,1,transaction_charged_twice
+Can I cancel an order if I haven't received the item yet? And how can I get my money back? Please help. Thanks.,Check pending payment status,1,request_refund
+It's been some time ago that I placed an order and it just isn't coming. At this point just give me back my money because I'm not paying them.,Start a refund request,0,request_refund
+I ordered online weeks ago and I never received my package in the mail and I don't want to wait any more. So if I could get my money back now that would be great.,Check pending payment status,1,request_refund
+I was just needing to know why my card got declined,Investigate duplicate transaction,1,declined_card_payment
+"I want a refund, but I haven't received the item yet. Can I cancel it and get my funds back? How do I do that.",Check pending payment status,1,request_refund
+My purchases from this morning still have pending payments.,Investigate declined payment,1,pending_card_payment
+What do I do if I've been charged twice for the same transaction?,Investigate duplicate transaction,0,transaction_charged_twice
+What is the return policy?,Start a refund request,0,request_refund
+"I need a refund and cancel a transaction on an item I purchased and i need it as soon as possible, please!",Check pending payment status,1,request_refund
+I received duplicate charges.,Investigate duplicate transaction,0,transaction_charged_twice
+Why is there are there two of the same transaction?,Start a refund request,1,transaction_charged_twice
+My card payment still pending,Check pending payment status,0,pending_card_payment
+What are the reasons why a card payment would be declined?,Investigate declined payment,0,declined_card_payment
+Card payment is showing as pending,Check pending payment status,0,pending_card_payment
+"I have made a payment by my card, and its still pending since a long time. Could you please tell me when it will process.",Investigate declined payment,1,pending_card_payment
+Can i cancel this purchase?,Start a refund request,0,request_refund
+A payment is showing twice. Why is that?,Investigate duplicate transaction,0,transaction_charged_twice
+There is a payment showing as pending and hasn't posted for a few days.  When will it post?,Investigate declined payment,1,pending_card_payment
+Why is my payment in pending status?,Investigate declined payment,1,pending_card_payment
+I made a payment with my card and it hasn't changed. How long do you think this will take?,Check pending payment status,0,pending_card_payment
+Why is my payment in pending status?,Check pending payment status,0,pending_card_payment
+Why is the payment from my card still pending?,Investigate declined payment,1,pending_card_payment
+Why did my payment fail?,Investigate duplicate transaction,1,declined_card_payment
+Is it possible to get a refund for the item?,Check pending payment status,1,request_refund
+I made a payment that is not yet complete.,Check pending payment status,0,pending_card_payment
+I need to cancel a purchase that I made the other day.,Check pending payment status,1,request_refund
+Why is my payment still pending?,Investigate declined payment,1,pending_card_payment
+I need a transaction reversed from my account.,Investigate duplicate transaction,0,transaction_charged_twice
+There is a payment that i made that i noticed has not gone thru yet. Can i ask why?,Check pending payment status,0,pending_card_payment
+"My account shows I have been charged twice for the same meal. How do I get the second payment voided and returned to me? I do not eat out much and my family is living paycheck to paycheck,  mostly. I cannot afford to spend more money than necessary, as is, so I must see to it that the cost be promptly credited back onto my card.",Investigate duplicate transaction,0,transaction_charged_twice
+My card payment says pending and it hasn't changed,Check pending payment status,0,pending_card_payment
+Why are the things I bought earlier today still showing as pending?,Check pending payment status,0,pending_card_payment
+I've tried several times to make a payment and every time my card is declined? Could my card be locked? I don't know what to do.,Investigate declined payment,0,declined_card_payment
+The payment for the card did not go through,Investigate duplicate transaction,1,declined_card_payment
+Why is my payment declined? It looked like everything worked ok and my account was fine.,Investigate duplicate transaction,1,declined_card_payment
+Can I get my money back on an item?,Check pending payment status,1,request_refund
+Why does a payment show up twice?,Start a refund request,1,transaction_charged_twice
+I would like to report an issue with my product and want to get it refunded,Check pending payment status,1,request_refund
+Can I get a refund on an item?,Check pending payment status,1,request_refund
+Can I have a refund for one of your products?,Check pending payment status,1,request_refund
+Can you tell me why my card keeps getting declined every time I try to use it?,Investigate declined payment,0,declined_card_payment
+I have been charged for one thing two times.,Start a refund request,1,transaction_charged_twice
+I've made a card payment a couple of days ago now but it looks like the money is stuck. How long does it typically take for the payment to go through?,Investigate declined payment,1,pending_card_payment
+What do I need to do for a refund?,Check pending payment status,1,request_refund
+Several items I have charged this week are appearing twice.  Please review my statement and remove any duplicate charges.,Investigate duplicate transaction,0,transaction_charged_twice
+I had a card payment that was declined.  Why?,Investigate duplicate transaction,1,declined_card_payment
+Why didn;t my payment work,Investigate declined payment,0,declined_card_payment
+"My card payment is just showing up as pending and it has been a while , what's going on with that, it should be going through at some point?",Check pending payment status,0,pending_card_payment
+Why would my card payment not work?,Investigate declined payment,0,declined_card_payment
+is there a reason that my payment didnt go through,Investigate duplicate transaction,1,declined_card_payment
+I need my purchase cancelled.,Start a refund request,0,request_refund
+Canceling my order is what I need to do right now.,Start a refund request,0,request_refund
+I have a payment which has not been approved.,Check pending payment status,0,pending_card_payment
+The first payment I attempted for my card at the store earlier did not process so I had to make a second attempt. The second time it worked. It now appears I was charged twice. After looking at the app I see a pending charge. Please remove the pending amount because it is clearly not accurate and was declined.,Start a refund request,1,transaction_charged_twice
+I'm not sure why the card payment didn't work.,Investigate duplicate transaction,1,declined_card_payment
+"Hi, Today i have tried to make payment by my new card, but payment got declined many times. I am very disappointed, please look into this.",Investigate duplicate transaction,1,declined_card_payment
+Why are the payments being declined on my new card?  I tried several times to use my new card to pay for my gas at the Shell station in my neighborhood.  I am very distressed about my new card not working.,Investigate declined payment,0,declined_card_payment
+Why is my card payment still a pending transaction?,Investigate declined payment,1,pending_card_payment
+"Hi, I checked my transactions and saw that I was charged twice during a restaurant visit. I would like to get my money back.",Start a refund request,1,transaction_charged_twice
+Why am I getting double charged for multiple transactions?,Start a refund request,1,transaction_charged_twice
+I made a card payment but it didn't work. Why not?,Investigate declined payment,0,declined_card_payment
+How do I get my money back for something I bought?,Check pending payment status,1,request_refund
+Can I get a refund on an item?,Start a refund request,0,request_refund
+My transaction is showing several times.,Start a refund request,1,transaction_charged_twice
+My statement shows different transaction times.,Investigate duplicate transaction,0,transaction_charged_twice
+Several items I have charged this week are appearing twice.  Please review my statement and remove any duplicate charges.,Start a refund request,1,transaction_charged_twice
+Why does the same transaction appear multiple times?,Start a refund request,1,transaction_charged_twice
+Please delete the duplicate payment that was made to my account. One payment is still pending and I do not want to pay twice.,Start a refund request,1,transaction_charged_twice
+I made an online purchase and the order has not shown up. Give me my money back.,Start a refund request,0,request_refund
+Why does the same transaction appear multiple times?,Investigate duplicate transaction,0,transaction_charged_twice
+Please explain why my payment was declined? I thought everything was good.,Investigate declined payment,0,declined_card_payment
+My product hasn't arrived even though I ordered it a while ago. I want a refund!,Check pending payment status,1,request_refund
+My card payment says pending and it hasn't changed,Investigate declined payment,1,pending_card_payment
+Can I return an item?,Start a refund request,0,request_refund
+How do I reverse a transaction on my account?,Check pending payment status,1,request_refund
+How do I receive a refund for my item?,Start a refund request,0,request_refund
+Can I request a refund,Check pending payment status,1,request_refund
+I tried to make a payment with my card and it was declined. Why is it pending?,Investigate declined payment,1,pending_card_payment
+I was wondering why my card was declined,Investigate declined payment,0,declined_card_payment
+Why have you declined my card payment?,Investigate declined payment,0,declined_card_payment
+"Hello, I just checked my card transactions and saw that I was charged twice for a restaurant visit I did earlier this week. Is it possible to remove one of them and get my false paid money pack?",Start a refund request,1,transaction_charged_twice
+I was wondering how long does it take for a payment to go thru? It seems my last payment is stuck and hasn't moved.,Investigate declined payment,1,pending_card_payment
+My card did not go through in a shop,Investigate duplicate transaction,1,declined_card_payment
+Why has my card been declined?,Investigate declined payment,0,declined_card_payment
+Why was I charged twice for the same transaction?,Investigate duplicate transaction,0,transaction_charged_twice
+I tried to make a purchase in the store but my card was declined.,Investigate duplicate transaction,1,declined_card_payment
+Why has my card been declined?,Investigate duplicate transaction,1,declined_card_payment
+"Hi,  One of payment is still coming as pending for which i have already paid by card. I guess it did not processed, could you please check and update me.",Investigate declined payment,1,pending_card_payment
+"I just bought an item and would like to stop payment, is this possible?  The item has not been received yet.",Start a refund request,0,request_refund
+I would like it if I could get an item refunded,Start a refund request,0,request_refund
+Canceling my order is what I need to do right now.,Check pending payment status,1,request_refund
+I no longer want this can i cancel my purchase?,Start a refund request,0,request_refund
+I have an incorrect charge and would like a refund.,Start a refund request,0,request_refund
+"When I use my card, it says decline?",Investigate declined payment,0,declined_card_payment
+"Hey, I ordered a thing but changed my mind and want a refund on it. Since I haven't received the thing, would you just go ahead and cancel the payment for me?",Check pending payment status,1,request_refund
+I think I was double charged,Investigate duplicate transaction,0,transaction_charged_twice
+"Looks like my card payment was duplicated after all. I went to pay at the store earlier, got declined once,second time it works. App still stays pending for one of the payments. Can you remove one of them as it's wrong and clearly was declined?",Start a refund request,1,transaction_charged_twice
+Hello I changed my mind and really need a refund on one of things I bought recently. Can you please cancel the transaction and get me my money back. Pls it's urgent,Check pending payment status,1,request_refund
+Can you explain the various transaction times shown on my statement?,Investigate duplicate transaction,0,transaction_charged_twice
+How do I get a refund for an item I bought?,Start a refund request,0,request_refund
+I bought an item and now I want a refund.,Start a refund request,0,request_refund
+Can I return an item?,Check pending payment status,1,request_refund
+Why has my payment been declined? I paid by card.,Investigate declined payment,0,declined_card_payment
+"I had a problem with my card payment, can you help?",Investigate declined payment,0,declined_card_payment
+there were two of the same charge to my account,Start a refund request,1,transaction_charged_twice
+Is there a problem that makes my payments show pending?,Check pending payment status,0,pending_card_payment
+I want a refund on this.,Check pending payment status,1,request_refund
+I'm sure I have enough money so why didn't the store accept my card?,Investigate duplicate transaction,1,declined_card_payment
+Can you please refund my item?,Start a refund request,0,request_refund
+why do I have a pending payment?,Check pending payment status,0,pending_card_payment
+I made a payment that seems to be stuck. It's been a couple of days already. Can you tell me how long it will take?,Investigate declined payment,1,pending_card_payment
+i haven't received my order and want a refund,Check pending payment status,1,request_refund
+I made a card payment by my card but it failed. Please let me know when the payment will get completed as its still pending.,Investigate declined payment,1,pending_card_payment
+"My account shows I have been charged twice for the same meal. How do I get the second payment voided and returned to me? I do not eat out much and my family is living paycheck to paycheck,  mostly. I cannot afford to spend more money than necessary, as is, so I must see to it that the cost be promptly credited back onto my card.",Start a refund request,1,transaction_charged_twice
+My card was refused,Investigate declined payment,0,declined_card_payment
+How long does it take for a new purchase to stop being considered pending?,Check pending payment status,0,pending_card_payment
+My purchase from this morning still is pending.,Check pending payment status,0,pending_card_payment
+"the product is not working, can I get a refund?",Check pending payment status,1,request_refund
+A card payment on my account is shown as pending.,Investigate declined payment,1,pending_card_payment
+Am I able to get a refund for a purchase?,Check pending payment status,1,request_refund
+The card payment I made didn't work.,Investigate duplicate transaction,1,declined_card_payment
+I've tried using my card multiple times and it keeps getting declined.,Investigate declined payment,0,declined_card_payment
+"Looks like my card payment was made twice by mistake. I paid at the store earlier which rejected once, second time it worked. App stays at pending for one of the payments. Can you please remove one of them as it's wrong and clearly was declined?",Start a refund request,1,transaction_charged_twice
+I have a duplicate payment on my card.,Investigate duplicate transaction,0,transaction_charged_twice
+I want a refund for an item,Check pending payment status,1,request_refund
+Is it possible to have an item refunded?,Check pending payment status,1,request_refund
+For some reason my card payment didn't work,Investigate declined payment,0,declined_card_payment
+How long does it take for a new purchase to stop being considered pending?,Investigate declined payment,1,pending_card_payment
+I was wondering how long does it take for a payment to go thru? It seems my last payment is stuck and hasn't moved.,Check pending payment status,0,pending_card_payment
+"I received my new card and tried using it today, just to have it show declined over and over again.  Why is this happening?",Investigate declined payment,0,declined_card_payment
+Why are my purchases from this morning still pending?,Investigate declined payment,1,pending_card_payment
+I made a payment and it is showing up twice,Start a refund request,1,transaction_charged_twice
+My card payment doesn't work.,Investigate duplicate transaction,1,declined_card_payment
+"Looks like my card payment was duplicated after all. I went to pay at the store earlier, got declined once,second time it works. App still stays pending for one of the payments. Can you please remove one of them as it's wrong and was declined?",Investigate duplicate transaction,0,transaction_charged_twice
+Why do I have two charges It should only be one charge?,Start a refund request,1,transaction_charged_twice
+Please could you give me a refund,Check pending payment status,1,request_refund
+tell me how to get a refund for something I bought.,Start a refund request,0,request_refund
+Why is there a payment showing twice?,Start a refund request,1,transaction_charged_twice
+How many days does a regular transaction take to complete?  I see a pending payment that hasn't changed in the last several days.,Check pending payment status,0,pending_card_payment
+Why did I get charged twice for the same thing,Investigate duplicate transaction,0,transaction_charged_twice
+Can you tell me why my card payment did not work?,Investigate duplicate transaction,1,declined_card_payment
+Why was I charged twice for my item!,Investigate duplicate transaction,0,transaction_charged_twice
+Am I able to get a refund for a purchase?,Start a refund request,0,request_refund
+"I don't want to buy this car anymore, can I cancel the transaction and get a quick refund back?",Start a refund request,0,request_refund
+"I made a card payment, but it has been declined?",Investigate declined payment,0,declined_card_payment
+I have not received an item i ordered yet so i want to cancel it and get a refund. Can you please guide me on how to go about it?,Start a refund request,0,request_refund
+I made a payment and it appears it is showing twice,Investigate duplicate transaction,0,transaction_charged_twice
+I made a payment with my card and it hasn't changed. How long do you think this will take?,Investigate declined payment,1,pending_card_payment
+How is my card payment still pending?,Check pending payment status,0,pending_card_payment
+How can I get a refund for an item I purchased but has not yet arrived?,Start a refund request,0,request_refund
+Can you refund my purchase?,Check pending payment status,1,request_refund
+Can you refund my purchase?,Start a refund request,0,request_refund
+I have a duplicate charge,Investigate duplicate transaction,0,transaction_charged_twice
+I want this fee reversed from my account.,Start a refund request,0,request_refund
+How does on apply fora refund on an item he ordered? I ordere an item and have not received it yet so i want to cancel it and get a refund,Check pending payment status,1,request_refund
+What is the reason my payment was not accepted?,Investigate declined payment,0,declined_card_payment
+I have a duplicate payment on my card.,Start a refund request,1,transaction_charged_twice
+I bought something and now I want a refund.,Start a refund request,0,request_refund
+Is there a problem with the payment that I see is still pending?,Investigate declined payment,1,pending_card_payment
+"Everything seems fine with my account, so why did it decline my payment?",Investigate duplicate transaction,1,declined_card_payment
+My statement has a charge that shouldn't have been made.,Start a refund request,0,request_refund
+I could not use my card in a store.,Investigate duplicate transaction,1,declined_card_payment
+i bought the wrong size and would like a refund,Check pending payment status,1,request_refund
+My account was charged twice for one purchase,Investigate duplicate transaction,0,transaction_charged_twice
+What are the reasons why a card payment would be declined?,Investigate duplicate transaction,1,declined_card_payment
+Why isn't my card working? I was pumped to use my new card but it keeps getting declined. Help please.,Investigate duplicate transaction,1,declined_card_payment
+I was charged several times for something,Start a refund request,1,transaction_charged_twice
+Why was I charged twice for the same thing?,Start a refund request,1,transaction_charged_twice
+My account was charged twice for one purchase,Start a refund request,1,transaction_charged_twice
+Can you tell me why my card is not working? I keep trying to use it but it keeps rejecting my payment. I am being careful and entering the info correctly but it still happens.,Investigate duplicate transaction,1,declined_card_payment
+What does pending payment mean?,Investigate declined payment,1,pending_card_payment
+Reason for my card to decline,Investigate declined payment,0,declined_card_payment
+I would like to return my purchases,Start a refund request,0,request_refund
+I could not use my card in a store.,Investigate declined payment,0,declined_card_payment
+Why is their a charge pending on my card still?,Investigate declined payment,1,pending_card_payment
+How come there is a duplicate charge on my card?,Investigate duplicate transaction,0,transaction_charged_twice
+I have been charged twice for the same transaction.,Investigate duplicate transaction,0,transaction_charged_twice
+"I was charged twice, when I didn't purchase anything twice.",Investigate duplicate transaction,0,transaction_charged_twice
+Why was I charged twice for my item!,Start a refund request,1,transaction_charged_twice
+What could the reason be that my payment card was declined?,Investigate declined payment,0,declined_card_payment
+My bill shows the same charge more than once,Investigate duplicate transaction,0,transaction_charged_twice
+Who should I talk to or go to resolve a duplicate charge on my statement?,Investigate duplicate transaction,0,transaction_charged_twice
+Why didn;t my payment work,Investigate duplicate transaction,1,declined_card_payment
+I have a duplicate payment on my account,Investigate duplicate transaction,0,transaction_charged_twice
+There is a payment that I was charged two times for.,Start a refund request,1,transaction_charged_twice
+I need to know when a payment will actually go through. I completed a payment using my card but it is just showing as pending at this point and it has been a while ago.,Investigate declined payment,1,pending_card_payment
+The card payment I made didn't work.,Investigate declined payment,0,declined_card_payment
+I'd like to discuss an order I placed quite a long time ago. I have yet to receive it and am growing upset.  I want a refund as I now refuse to pay for the product.,Start a refund request,0,request_refund
+I made a purchase and would like to get a refund for what I bought can you have the money put back in my account?,Start a refund request,0,request_refund
+Give me a refund,Check pending payment status,1,request_refund
+I was charged two times for the same thing.,Start a refund request,1,transaction_charged_twice
+What does it mean if it says that my payment is pending?,Investigate declined payment,1,pending_card_payment
+"I made a card payment, but it has been declined?",Investigate duplicate transaction,1,declined_card_payment
+I was charged for the same thing twice,Start a refund request,1,transaction_charged_twice
+I have a payment that has not gone through yet,Check pending payment status,0,pending_card_payment
+"Hi, is everything in good standing with my card? I am receiving multiple ""decline"" messages.",Investigate duplicate transaction,1,declined_card_payment
+Why hasn't payment gone through yet?,Check pending payment status,0,pending_card_payment
+Why is my payment declined? It looked like everything worked ok and my account was fine.,Investigate declined payment,0,declined_card_payment
+"I should only have one charge, but it shows two.",Start a refund request,1,transaction_charged_twice
+I need my purchase cancelled.,Check pending payment status,1,request_refund
+I would like to receive a refund for something I bought.,Start a refund request,0,request_refund
+What's the procedure for canceling a purchase?,Start a refund request,0,request_refund
+To many charges on my card how do I go about fixing that?,Investigate duplicate transaction,0,transaction_charged_twice
+Why are all my card payments being declined?,Investigate duplicate transaction,1,declined_card_payment
+I don't know what pending transaction means.,Investigate declined payment,1,pending_card_payment
+"I went to the store and tried to make a purchase.  The first time, it was declined, but the second one went through.  But my App shows me that I've already been charged once and the second charge is still pending.  Can you make sure that I'm not charged twice?",Start a refund request,1,transaction_charged_twice
+Why was I double charged?,Start a refund request,1,transaction_charged_twice
+Why is my card payment still listed as pending?,Check pending payment status,0,pending_card_payment
+It seems like my card payment didn't work.,Investigate declined payment,0,declined_card_payment
+I am waiting for a payment to be processed,Investigate declined payment,1,pending_card_payment
+How long does it take for a purchase to go from pending to authorised?,Check pending payment status,0,pending_card_payment
+What is your refund policy for products I have purchased?,Check pending payment status,1,request_refund
+"My card payment is just showing up as pending and it has been a while , what's going on with that, it should be going through at some point?",Investigate declined payment,1,pending_card_payment
+I want a refund for my item,Check pending payment status,1,request_refund
+Why are the payments being declined on my new card?  I tried several times to use my new card to pay for my gas at the Shell station in my neighborhood.  I am very distressed about my new card not working.,Investigate duplicate transaction,1,declined_card_payment
+There's a duplicate charge on my account?,Start a refund request,1,transaction_charged_twice
+I want a refund for an item,Start a refund request,0,request_refund
+How long does it take for a purchase to go from pending to authorised?,Investigate declined payment,1,pending_card_payment
+Why is my purchase showing as pending?,Check pending payment status,0,pending_card_payment
+I'd like to discuss an order I placed quite a long time ago. I have yet to receive it and am growing upset.  I want a refund as I now refuse to pay for the product.,Check pending payment status,1,request_refund
+There is a duplicate payment on my card. Why?,Investigate duplicate transaction,0,transaction_charged_twice
+I made a purchase recently but I have decided that I'm not buying it and I need to receive my money back. Can you please give me a refund ASAP. It's extremely urgent.,Check pending payment status,1,request_refund
+Can I get my money back on an item?,Start a refund request,0,request_refund
+There are duplicate transactions on my account,Investigate duplicate transaction,0,transaction_charged_twice
+Why do you keep declining my payment?I tried several times with this card and it is just not working.,Investigate duplicate transaction,1,declined_card_payment
+How long does it actually take for a card payment to go through? There's one stuck since a couple days already that doesn't seem to move,Investigate declined payment,1,pending_card_payment
+I made a purchase earlier today but it is still listed as pending- when will it go through?,Check pending payment status,0,pending_card_payment
+"I initiated a payment a while ago and it is still showing as ""pending"", how long will it take to clear?",Check pending payment status,0,pending_card_payment
+It looks like I was charged twice for a single transaction,Investigate duplicate transaction,0,transaction_charged_twice
+Can I get a refund?,Check pending payment status,1,request_refund
+my payment was rejected,Investigate declined payment,0,declined_card_payment
+My product hasn't arrived even though I ordered it a while ago. I want a refund!,Start a refund request,0,request_refund
+My purchases from this morning are showing up as payment pending. Can you tell me why?,Check pending payment status,0,pending_card_payment
+I purchases several items today. Why are they still showing pending?,Check pending payment status,0,pending_card_payment
+How do I reverse a transaction on my account?,Start a refund request,0,request_refund
+"Hi, I checked my transactions and saw that I was charged twice during a restaurant visit. I would like to get my money back.",Investigate duplicate transaction,0,transaction_charged_twice
+I got double charged!,Investigate duplicate transaction,0,transaction_charged_twice
+I noticed that my card was charged more than once for one thing.,Investigate duplicate transaction,0,transaction_charged_twice
+I got charged two times for a transaction,Start a refund request,1,transaction_charged_twice
+Hello. How do i go about getting a refund of an item i bought ? I want to cancel the payment since i have not received the item yet.,Check pending payment status,1,request_refund
+I've tried several times to make a payment and every time my card is declined? Could my card be locked? I don't know what to do.,Investigate duplicate transaction,1,declined_card_payment
+There are two of the same charge on my statement.,Start a refund request,1,transaction_charged_twice
+"Good day, in reviewing my credit card activity over the last several days, I see a repeated charge for a restaurant that I went to. The charge was put through twice, so I would like one of the charges corrected and the amount that was withdrawn to be reinstated please.",Start a refund request,1,transaction_charged_twice
+My card payment still pending,Investigate declined payment,1,pending_card_payment
+"My payment has been declined!! What's going on, I thought everything was alright and working well?",Investigate duplicate transaction,1,declined_card_payment
+I got charged twice,Start a refund request,1,transaction_charged_twice
+I have an incorrect charge and would like a refund.,Check pending payment status,1,request_refund
+How can I get a refund for a purchase?,Start a refund request,0,request_refund
+What happens when I am charged twice?,Start a refund request,1,transaction_charged_twice
+What's the pending length for credit transactions? I've had one in my pending category now for days and it won't move to processed.,Check pending payment status,0,pending_card_payment
+Could you please tell me why my card payment didn't work?,Investigate declined payment,0,declined_card_payment
+How do I get a refund for an item I bought?,Check pending payment status,1,request_refund
+"It's been over a month and i still haven't received my goods! I ordered a pencil for crying out loud, it's not that hard to deliver that! I'm done with these people, give me a refund immediately! I'll search for my Japanese exclusive pencil elsewhere!",Check pending payment status,1,request_refund
+When will the transaction go through?,Investigate declined payment,1,pending_card_payment
+Why did my card payment not work?,Investigate duplicate transaction,1,declined_card_payment
+I need a refund for something I bought.,Start a refund request,0,request_refund
+"Hi need your help for getting the refund or cancel the payment of an item, i have ordered but still have not received it.",Start a refund request,0,request_refund
+How does on apply fora refund on an item he ordered? I ordere an item and have not received it yet so i want to cancel it and get a refund,Start a refund request,0,request_refund
+My card didn't go through.  It doesn't make sense.  You told me that everything was ok.,Investigate duplicate transaction,1,declined_card_payment
+"Hello, i'd like to inform you of an issue i'm currently experiencing. The goods i have ordered from your website have still not arrived yet; it has been over 3 weeks. I would like to be issued a refund swiftly and be redirected to more competent people. Thank you for your assistance.",Start a refund request,0,request_refund
+I need this item refunded,Check pending payment status,1,request_refund
+My card was rejected,Investigate declined payment,0,declined_card_payment
+How do I get my money back for something I bought?,Start a refund request,0,request_refund
+Why do I have duplicate transactions for one purchase?,Investigate duplicate transaction,0,transaction_charged_twice
+I don't know what a pending payment is.,Check pending payment status,0,pending_card_payment
+I have been charged twice for the same thing!,Investigate duplicate transaction,0,transaction_charged_twice
+What's the pending length for credit transactions? I've had one in my pending category now for days and it won't move to processed.,Investigate declined payment,1,pending_card_payment
+Why is my purchase showing as pending?,Investigate declined payment,1,pending_card_payment
+I made an online purchase and the order has not shown up. Give me my money back.,Check pending payment status,1,request_refund
+"It says ""pending payment?"" Why is it saying this?",Investigate declined payment,1,pending_card_payment
+There is a transaction showing up several times.,Start a refund request,1,transaction_charged_twice
+Is there an issue with my card payment as it has not gone through.,Investigate declined payment,0,declined_card_payment
+I bought something and want the money refunded can I get some help with that?,Start a refund request,0,request_refund
+I was charged too many times for one transaction.,Start a refund request,1,transaction_charged_twice
+When is a payment I made with my card going to clear>,Check pending payment status,0,pending_card_payment
+I am waiting for a payment to be processed,Check pending payment status,0,pending_card_payment
+I had a decline on my card. Why?,Investigate declined payment,0,declined_card_payment
+My card payment didn't go through.,Investigate duplicate transaction,1,declined_card_payment
+"Hello, I recently ordered an item and I need help with cancelling and processing a refund as soon as possible. It's very important that I get my refund quickly.",Check pending payment status,1,request_refund
+"My card payment is just showing up as pending since forever, what's going on with that, it should be going through at some point?",Investigate declined payment,1,pending_card_payment
+"Looks like my card payment was made twice by mistake. I paid at the store earlier which rejected once, second time it worked. App stays at pending for one of the payments. Can you please remove one of them as it's wrong and clearly was declined?",Investigate duplicate transaction,0,transaction_charged_twice
+Can I receive a refund for an item I purchased?,Start a refund request,0,request_refund
+When will the transaction go through?,Check pending payment status,0,pending_card_payment
+How can a payment be declined,Investigate declined payment,0,declined_card_payment
+My order needs to be canceled.,Check pending payment status,1,request_refund
+I am interested in cancelling a purchase,Start a refund request,0,request_refund
+"I was out today looking forward to paying with my new card, turns out the payment kept getting declined. This is really sad, what's going on?",Investigate declined payment,0,declined_card_payment
+There is more than one charge on my account for a transaction.,Start a refund request,1,transaction_charged_twice
+Can I get an item refunded?,Start a refund request,0,request_refund
+I have been double charged,Investigate duplicate transaction,0,transaction_charged_twice
+Please help me get a refund?,Start a refund request,0,request_refund
+Why do you keep declining my payment?I tried several times with this card and it is just not working.,Investigate declined payment,0,declined_card_payment
+How long will my payment be pending?,Check pending payment status,0,pending_card_payment
+Is there a reason my payments are pending?,Check pending payment status,0,pending_card_payment
+"It seems my card payment was completed twice. I paid at the store previously and the first one did not seem to go through. After a second attempt, it did go through. I now see within the app that I have been charged twice with one of them pending. Can you please remove the pending amount because it is clearly something that was declined?",Investigate duplicate transaction,0,transaction_charged_twice
+My account seems a bit off and getting weird charges.,Start a refund request,1,transaction_charged_twice
+How long does it take for a payment to change from pending?,Investigate declined payment,1,pending_card_payment
+I have a transaction showing multiple times.,Start a refund request,1,transaction_charged_twice
+I am quite aggravated that I ordered online almost a month ago and I never got my package and I paid for it. I would really appreciate it if I could get a full refund back now.,Start a refund request,0,request_refund
+Can you help me process a refund?,Start a refund request,0,request_refund
+Would I be able to refund an item?,Check pending payment status,1,request_refund
+My card couldn't pay in a shop.,Investigate duplicate transaction,1,declined_card_payment
+Why is the payment from my card still pending?,Check pending payment status,0,pending_card_payment
+"Hey, I ordered a thing but changed my mind and want a refund on it. Since I haven't received the thing, would you just go ahead and cancel the payment for me?",Start a refund request,0,request_refund
+How long does it take for my payment to process?,Investigate declined payment,1,pending_card_payment
+I was charged twice for an in-store purchase that I thought was declined.  My App says that it's still pending for one of the payments. Please make sure one of the charges is removed.,Investigate duplicate transaction,0,transaction_charged_twice
+I have a payment which has not been approved.,Investigate declined payment,1,pending_card_payment
+Duplicate transactions appear on my account,Start a refund request,1,transaction_charged_twice
+Can you help me? I have a duplicate transaction on my account and I don't understand why.,Investigate duplicate transaction,0,transaction_charged_twice
+I would like to cancel a purchase.,Start a refund request,0,request_refund
+How do I receive a refund for my item?,Check pending payment status,1,request_refund
+I need to cancel a payment. Something i purchased a while ago still has not arrived and i'm not going to pay them if they won't send me what I purchased.,Start a refund request,0,request_refund
+Why wasn't my card payment accepted?,Investigate declined payment,0,declined_card_payment
+How is my card payment still pending?,Investigate declined payment,1,pending_card_payment
+Why is there a payment showing twice?,Investigate duplicate transaction,0,transaction_charged_twice
+I think I got charged twice for the same thing,Investigate duplicate transaction,0,transaction_charged_twice
+Why is the payment I made still pending?,Check pending payment status,0,pending_card_payment
+I made a card payment by my card but it failed. Please let me know when the payment will get completed as its still pending.,Check pending payment status,0,pending_card_payment
+Do you know the reason why my card payment was declined?,Investigate declined payment,0,declined_card_payment
+My credit card has been declined.,Investigate duplicate transaction,1,declined_card_payment
+There is a duplicate charge on my account.,Investigate duplicate transaction,0,transaction_charged_twice
+How can I go about getting a refund?,Start a refund request,0,request_refund
+Transaction showing up many times.,Investigate duplicate transaction,0,transaction_charged_twice
+Why did my card payment get declined?,Investigate declined payment,0,declined_card_payment
+Card payment is showing as pending,Investigate declined payment,1,pending_card_payment
+My card payment did not go through.,Investigate duplicate transaction,1,declined_card_payment
+There is a payment that I was charged two times for.,Investigate duplicate transaction,0,transaction_charged_twice
+Is it possible to get a refund?,Start a refund request,0,request_refund
+I was charged twice.,Investigate duplicate transaction,0,transaction_charged_twice
+Duplicate transactions appear on my account,Investigate duplicate transaction,0,transaction_charged_twice
+I want to talk about an order that I placed a long time ago and have yet to receive. I demand a refund due to lack of delivery of the product!  I refuse to pay for something I never got.,Check pending payment status,1,request_refund
+A transaction posted twice to my account.,Investigate duplicate transaction,0,transaction_charged_twice
+My payment is in the app but hasn't gone through yet,Check pending payment status,0,pending_card_payment
+"May monthly payment to Apple has been declined but I don't know why, they are going to re-try the payment and it must go through, can you tell me what is going on please?",Investigate declined payment,0,declined_card_payment
+Why am I getting double charged for multiple transactions?,Investigate duplicate transaction,0,transaction_charged_twice
+pending transaction?,Check pending payment status,0,pending_card_payment
+Do you give refunds?,Start a refund request,0,request_refund
+I think I got charged twice for the same thing,Start a refund request,1,transaction_charged_twice
+My statement has a charge that shouldn't have been made.,Check pending payment status,1,request_refund
+tell me how to get a refund for something I bought.,Check pending payment status,1,request_refund
+There is more than one charge on my account for a transaction.,Investigate duplicate transaction,0,transaction_charged_twice
+Why does my payment appear as pending?,Investigate declined payment,1,pending_card_payment
+I noticed a duplicate charge on my statement.,Start a refund request,1,transaction_charged_twice
+A card payment on my account is shown as pending.,Check pending payment status,0,pending_card_payment
+"I went to the store and tried to make a purchase.  The first time, it was declined, but the second one went through.  But my App shows me that I've already been charged once and the second charge is still pending.  Can you make sure that I'm not charged twice?",Investigate duplicate transaction,0,transaction_charged_twice
+Why have I been charged more than once for the same transaction?,Start a refund request,1,transaction_charged_twice
+I have two of the same charges on my account!,Investigate duplicate transaction,0,transaction_charged_twice
+Why would my payment for my card show as pending?,Investigate declined payment,1,pending_card_payment
+My account seems a bit off and getting weird charges.,Investigate duplicate transaction,0,transaction_charged_twice
+"Hello, I was just went through my recent transaction on my bank account and I just noticed that I was charged twice at a place that ate at this past week. Can I get that second transaction removed from my account?",Start a refund request,1,transaction_charged_twice
+I think I was charged double for something I bought - how long should I wait before reporting this?,Start a refund request,1,transaction_charged_twice
+Why didn't my payment process,Investigate declined payment,1,pending_card_payment
+Would I be able to refund an item?,Start a refund request,0,request_refund
+I had a decline on my card. Why?,Investigate duplicate transaction,1,declined_card_payment
+When I tried to pay in a store my card din't work,Investigate duplicate transaction,1,declined_card_payment
+"I'd like to get a refund for something I bought, is that possible?",Start a refund request,0,request_refund
+My card payment was not successful.,Investigate duplicate transaction,1,declined_card_payment
+I was charged too many times for one transaction.,Investigate duplicate transaction,0,transaction_charged_twice
+I completed a payment with my card a while ago. It's still showing up as pending. What time frame does this normally take? It doesn't appear to have worked.,Investigate declined payment,1,pending_card_payment
+I was wondering why my card was declined,Investigate duplicate transaction,1,declined_card_payment
+Can you help me? I have a duplicate transaction on my account and I don't understand why.,Start a refund request,1,transaction_charged_twice
+Can you explain the various transaction times shown on my statement?,Start a refund request,1,transaction_charged_twice
+I want a refund,Check pending payment status,1,request_refund
+A transaction is showing more than once.,Start a refund request,1,transaction_charged_twice
+I would like to return my purchases,Check pending payment status,1,request_refund
+Hello. I checked my transactions and saw I was double charged for a restaurant visit. Can I get my money back?,Investigate duplicate transaction,0,transaction_charged_twice
+My payment was declined,Investigate declined payment,0,declined_card_payment
+"Hello, I have recently made a purchase and have decided to cancel my purchase. Is there any way that you can cancel that transaction for me so I can get the money back? It's very important.",Check pending payment status,1,request_refund
+I want to know about your refund policy.,Check pending payment status,1,request_refund
+"My order hasn't shown up yet, what can I do?",Check pending payment status,1,request_refund
+I am concerned that I am being doubled charged for several items purchased in the past week.  Please review my statement and correct.,Start a refund request,1,transaction_charged_twice
+"My card payment has been declined, why?",Investigate duplicate transaction,1,declined_card_payment
+"Hello-Can you please help me get a refund from this merchant?  I ordered a product and would like to return it. I have been unsuccessful in getting the merchant to return my request for the past several days.  I understand it can take up to 45 days to process the dispute and issue a refund, however, if this can be expedited faster it would be very helpful to me.",Check pending payment status,1,request_refund
+What does it mean when it says that I have a payment that is pending?,Check pending payment status,0,pending_card_payment
+I have have multiple charges for one transaction.,Start a refund request,1,transaction_charged_twice
+is it possible to get a refund for something I purchased?,Check pending payment status,1,request_refund
+I want a refund on the things i bought,Check pending payment status,1,request_refund
+Do you know why my card payment has been declined?,Investigate declined payment,0,declined_card_payment
+Why am i being double charged for something?,Start a refund request,1,transaction_charged_twice
+I need this item refunded,Start a refund request,0,request_refund
+"Hi, status of one of my card payment is still pending from a while. Please let e know how much time it will take to complete.",Check pending payment status,0,pending_card_payment
+There are two of the same charges on my account.,Start a refund request,1,transaction_charged_twice
+Why are all my card payments being declined?,Investigate declined payment,0,declined_card_payment
+Can I exchange an item for a refund?,Check pending payment status,1,request_refund
+When I tried to pay in a store my card din't work,Investigate declined payment,0,declined_card_payment
+I think I was double charged,Start a refund request,1,transaction_charged_twice
+Why is the payment on my card still pending?,Check pending payment status,0,pending_card_payment
+"Is there something wrong with my card payment? It's been pending a really, really long time.",Investigate declined payment,1,pending_card_payment
+There is a payment that I made that hasn't gone through yet.,Investigate declined payment,1,pending_card_payment
+My card was not accepted in a shop,Investigate duplicate transaction,1,declined_card_payment
+I am concerned that I am being doubled charged for several items purchased in the past week.  Please review my statement and correct.,Investigate duplicate transaction,0,transaction_charged_twice
+How long does it actually take my card payment to make it to the account? I've made a payment a couple of days ago but it hasn't moved since.,Investigate declined payment,1,pending_card_payment
+How long does it take to get a refund on something I bought?,Start a refund request,0,request_refund
+Is there an issue with my card payment as it has not gone through.,Investigate duplicate transaction,1,declined_card_payment
+"I put in a payment a while ago and it has still not cleared and is showing up as ""pending"", how long does it take to clear?",Investigate declined payment,1,pending_card_payment
+How long does a payment show as pending before i should worry about it?,Investigate declined payment,1,pending_card_payment
+"I was just shopping and my payment was declined in a store!  It was very embarrassing, what is going on and when will it be fixed?",Investigate declined payment,0,declined_card_payment
+I would like to receive a refund for something I bought.,Check pending payment status,1,request_refund
+Why are my payments not working and show pending?,Investigate declined payment,1,pending_card_payment
+Card payment still pending.,Check pending payment status,0,pending_card_payment
+How do I check to see why my card payment was declined?,Investigate declined payment,0,declined_card_payment
+"My card has been pending for a while, what should I do?",Check pending payment status,0,pending_card_payment
+My card payment did not go through.,Investigate declined payment,0,declined_card_payment
+Is it possible to have an item refunded?,Start a refund request,0,request_refund
+I could not get my card to work at a shop.,Investigate declined payment,0,declined_card_payment
+I have have multiple charges for one transaction.,Investigate duplicate transaction,0,transaction_charged_twice
+Hello. How do i go about getting a refund of an item i bought ? I want to cancel the payment since i have not received the item yet.,Start a refund request,0,request_refund
+The payment on my card shows as pending.,Investigate declined payment,1,pending_card_payment
+I need a refund for something I bought.,Check pending payment status,1,request_refund
+I want to get a refund.,Start a refund request,0,request_refund
+I got double charged!,Start a refund request,1,transaction_charged_twice
+There is a transaction showing up several times.,Investigate duplicate transaction,0,transaction_charged_twice
+why couldn't I use my card at a store?,Investigate duplicate transaction,1,declined_card_payment
+"Hi,  One of payment is still coming as pending for which i have already paid by card. I guess it did not processed, could you please check and update me.",Check pending payment status,0,pending_card_payment
+There is a payment that i made that i noticed has not gone thru yet. Can i ask why?,Investigate declined payment,1,pending_card_payment
+I need to find out why my pending payment hasn't gone through.,Investigate declined payment,1,pending_card_payment
+I was charged twice for a few things this week when I only bought one. What do I do?,Start a refund request,1,transaction_charged_twice
+"Hi need your help for getting the refund or cancel the payment of an item, i have ordered but still have not received it.",Check pending payment status,1,request_refund
+My transaction is showing several times.,Investigate duplicate transaction,0,transaction_charged_twice
+Why was my card declined?,Investigate declined payment,0,declined_card_payment
+"Hello, I recently ordered an item and I need help with cancelling and processing a refund as soon as possible. It's very important that I get my refund quickly.",Start a refund request,0,request_refund
+My card did not work at store.,Investigate duplicate transaction,1,declined_card_payment
+I made a payment and it is showing up twice,Investigate duplicate transaction,0,transaction_charged_twice
+"My card has been pending for a while, what should I do?",Investigate declined payment,1,pending_card_payment
+It's been a few days since I've tried to pay a seller but the funds aren't going through. What is happening?,Investigate declined payment,1,pending_card_payment
+I got charged twice with a duplicate card. How do I resolve this?,Investigate duplicate transaction,0,transaction_charged_twice
+I have not received an item i ordered yet so i want to cancel it and get a refund. Can you please guide me on how to go about it?,Check pending payment status,1,request_refund
+I purchases several items today. Why are they still showing pending?,Investigate declined payment,1,pending_card_payment
+Can you help me process a refund?,Check pending payment status,1,request_refund
+"I was wondering why my payment hasn't gone through yet, its been a while.",Investigate declined payment,1,pending_card_payment
+I have been double charged,Start a refund request,1,transaction_charged_twice
+I ordered something online a while ago and I haven't gotten it. I would like a refund.,Start a refund request,0,request_refund
+How can a payment be declined,Investigate duplicate transaction,1,declined_card_payment
+"I had a duplicate card and bought something and it showed up twice. I canceled my card, how do I get my money back?",Start a refund request,1,transaction_charged_twice
+"Help, I was charged twice!",Investigate duplicate transaction,0,transaction_charged_twice
+I just bought an item and would like to stop payment can you tell me if the item has been sent yet?,Start a refund request,0,request_refund
+Why do you keep declining my payment? I tried several times already with this card and it is just not working.,Investigate duplicate transaction,1,declined_card_payment
+"My card payment is showing up as pending for a very long time, what's going on with that, it should be going through at some point?",Check pending payment status,0,pending_card_payment
+My payment for my card is not working,Investigate declined payment,0,declined_card_payment
