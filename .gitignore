@@ -26,3 +26,4 @@ checkpoints/
 # System files
 .DS_Store
 Thumbs.db
+*.joblib
