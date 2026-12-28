@@ -1,0 +1,5 @@
+model,accuracy,macro_f1,false_positives,false_negatives
+Logistic Regression,0.990625,0.9906249084463715,2,1
+BERT-Tiny,0.946875,0.9467871780575363,2,15
+Logistic Regression - All Actions,0.99375,0.9916666666666667,2,2
+BERT-Tiny - All Actions,0.8296875,0.8080220158238733,2,107
