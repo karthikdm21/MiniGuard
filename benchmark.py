@@ -139,26 +139,18 @@ def main():
         test["action"]
     ))
 
+    print("Benchmark device: CPU")
+    print("Batch size: 1")
+    print("Test samples:", len(samples))
+    print("Requests per model:", len(samples) * 3)
+
+    results = []
+
     baseline = load_baseline()
 
     baseline_path = ROOT / "baseline.joblib"
 
     joblib.dump(baseline, baseline_path)
-
-    tokenizer = AutoTokenizer.from_pretrained(
-        MODEL_DIR
-    )
-
-    bert = AutoModelForSequenceClassification.from_pretrained(
-        MODEL_DIR
-    )
-
-    bert.eval()
-
-    print("Benchmark device: CPU")
-    print("Batch size: 1")
-    print("Test samples:", len(samples))
-    print("Measured requests per model:", len(samples) * 3)
 
     baseline_metrics = benchmark(
         lambda task, action: predict_baseline(
@@ -167,19 +159,8 @@ def main():
         samples
     )
 
-    bert_metrics = benchmark(
-        lambda task, action: predict_bert(
-            bert, tokenizer, task, action
-        ),
-        samples
-    )
-
     baseline_metrics["model_size_mib"] = (
         baseline_path.stat().st_size / (1024 ** 2)
-    )
-
-    bert_metrics["model_size_mib"] = get_folder_size(
-        MODEL_DIR
     )
 
     print_results(
@@ -187,36 +168,60 @@ def main():
         baseline_metrics
     )
 
-    print_results(
-        "BERT-Tiny",
-        bert_metrics
-    )
+    results.append({
+        "model": "Logistic Regression",
+        **baseline_metrics
+    })
 
-    speed_ratio = (
-        bert_metrics["mean_latency_ms"]
-        / baseline_metrics["mean_latency_ms"]
-    )
+    models = {
+        "BERT-Tiny V2": ROOT / "model_v2",
+        "BERT-Tiny V3": ROOT / "model_v3"
+    }
 
-    print(
-        f"\nBERT / baseline latency ratio: "
-        f"{speed_ratio:.2f}x"
-    )
+    for name, folder in models.items():
 
-    results = pd.DataFrame([
-        {
-            "model": "Logistic Regression",
-            **baseline_metrics
-        },
-        {
-            "model": "BERT-Tiny",
-            **bert_metrics
-        }
-    ])
+        tokenizer = AutoTokenizer.from_pretrained(
+            folder
+        )
 
-    results.to_csv(
+        model = AutoModelForSequenceClassification.from_pretrained(
+            folder
+        )
+
+        model.eval()
+
+        metrics = benchmark(
+            lambda task, action: predict_bert(
+                model,
+                tokenizer,
+                task,
+                action
+            ),
+            samples
+        )
+
+        metrics["model_size_mib"] = get_folder_size(
+            folder
+        )
+
+        print_results(name, metrics)
+
+        results.append({
+            "model": name,
+            **metrics
+        })
+
+    summary = pd.DataFrame(results)
+
+    summary.to_csv(
         RESULTS_DIR / "benchmark.csv",
         index=False
     )
+
+    print("\nFinal benchmark comparison")
+    print("-" * 80)
+
+    print(summary.round(4).to_string(index=False))
 
     print("\nBenchmark completed successfully.")
 
