@@ -27,3 +27,4 @@ checkpoints/
 .DS_Store
 Thumbs.db
 *.joblib
+model_v3/
